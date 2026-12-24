@@ -8,8 +8,8 @@ Un breve corso per chi non scrive codice. Impari a trasformare un'idea in qualco
 
 **[paulaner99.github.io/ClaudeCodeHelper](https://paulaner99.github.io/ClaudeCodeHelper/)**
 
-- 🇬🇧 Five lessons, about 20 minutes. Cheat sheet to print: [PDF](reference/en/cheat-sheet.pdf)
-- 🇮🇹 Cinque lezioni, circa 20 minuti. Scheda rapida da stampare: [PDF](reference/it/cheat-sheet.pdf)
+- 🇬🇧 Five lessons, about 20 minutes, and four optional ones for later. Cheat sheet to print: [PDF](reference/en/cheat-sheet.pdf)
+- 🇮🇹 Cinque lezioni, circa 20 minuti, e quattro facoltative per dopo. Scheda rapida da stampare: [PDF](reference/it/cheat-sheet.pdf)
 
 No internet? Download this folder (**Code**, then **Download ZIP**) and open `index.html`.
 Senza internet? Scarica questa cartella (**Code**, poi **Download ZIP**) e apri `index.html`.

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienilo in salute | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<ol class="steps" aria-label="Lezioni facoltative">
+<li><a href="0006-plan-a-huge-idea.html" title="Pianifica un&#x27;idea enorme">6</a></li>
+<li><a href="0007-put-it-online.html" title="Mettilo online">7</a></li>
+<li><a href="0008-let-claude-work-alone.html" title="Fai lavorare Claude da solo">8</a></li>
+<li><a href="0009-keep-it-healthy.html" title="Tienilo in salute" aria-current="page">9</a></li>
+</ol>
+<a href="../../reference/it/cheat-sheet.html">Scheda rapida</a>
+<a href="../en/0009-keep-it-healthy.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>Tienilo in salute</h1>
+<p class="goal">Alla fine di questa lezione il tuo progetto resta facile da modificare, e Claude ripete meno errori.</p>
+
+<div class="quiz">
+<p>Dalla lezione 1: a cosa serve CLAUDE.md?</p>
+<button type="button">A tenere l'elenco dei tuoi ticket</button>
+<button type="button" data-right>A ricordare a Claude cosa vuoi</button>
+<button type="button">A salvare le versioni dei file</button>
+<p class="why" hidden>Claude lo legge all'inizio di ogni sessione. In questa lezione lo migliori.</p>
+</div>
+<h2>Quando ti ripeti</h2>
+<p>Se dici a Claude la stessa cosa due volte, scrivila una volta sola:</p>
+<pre><code>Aggiungi questo a CLAUDE.md: scrivi sempre gli importi in euro, con due decimali.</code></pre>
+<p>Tieni il file corto. Claude lo legge tutto ogni volta, quindi togli quello che non è più vero.</p>
+<h2>Dopo una sessione difficile</h2>
+<p>Claude si è perso, o ha rifatto sempre lo stesso errore? Prima di lasciare quella sessione, scrivi <code>/retro</code>. Claude <a href="https://www.aihero.dev/skills-retro">riguarda cosa è andato storto</a> e propone come evitarlo la prossima volta. Non cambia niente finché non scegli tu. Poi chiedi:</p>
+<pre><code>Spiegami ogni proposta con parole semplici, e dimmi quali faresti tu.</code></pre>
+<p>Di' sì a quelle che capisci, poi mettilo su main.</p>
+<h2>Quando ogni piccola modifica rompe qualcosa</h2>
+<p>Succede ai progetti che crescono. In una nuova sessione scrivi <code>/improve-codebase-architecture</code>. Claude <a href="https://www.aihero.dev/skills-improve-codebase-architecture">studia il progetto</a> e prepara un rapporto con le parti da riordinare. Il rapporto è tecnico, quindi chiedi:</p>
+<pre><code>Dammi un link al rapporto. Spiegamelo con parole semplici, e dimmi da quale parte inizieresti.</code></pre>
+<p>Fanne una alla volta. Sulla pagina non vedrai differenze: saranno più facili le prossime modifiche.</p>
+<h2>Guarda le vecchie versioni</h2>
+<p>main ricorda tutto quello che ci hai messo:</p>
+<pre><code>Mostrami le ultime dieci versioni su main, con parole semplici.</code></pre>
+<p>Per tornare più indietro dell'ultima, di' quale versione vuoi, e chiedi prima cosa perdi.</p>
+<h2>Mettiti alla prova</h2>
+<div class="quiz">
+<p>Ogni piccola modifica rompe qualcos'altro. Cosa scrivi?</p>
+<button type="button">/wait-what in una nuova sessione</button>
+<button type="button">/grill-me in una nuova sessione</button>
+<button type="button" data-right>/improve-codebase-architecture in una nuova sessione</button>
+<p class="why" hidden>Trova le parti del progetto che rendono difficili le modifiche.</p>
+</div>
+<div class="end">
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://www.aihero.dev/skills-retro">la guida di Matt Pocock a retro</a> (in inglese).</p>
+<p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
+</div>
+
+<a class="next" href="../../reference/it/cheat-sheet.html">Apri la scheda rapida</a>
+</main>
+<footer>Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>

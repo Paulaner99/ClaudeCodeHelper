@@ -7,7 +7,7 @@ The course is based on these sources. The monthly update reads them again.
 - [Matt Pocock's skills: the files themselves](https://github.com/mattpocock/skills)
   What each skill really does. Use for: every skill the course teaches. Read the version people install today (`node tools/check.js` prints where it is), not the latest one in the repository.
 - [Matt Pocock's guides to each skill](https://www.aihero.dev/skills)
-  When to use a skill, and what usually goes wrong. Use for: lessons 2, 3 and 4.
+  When to use a skill, and what usually goes wrong. Use for: lessons 2, 3 and 4, and optional lessons 6, 8 and 9.
 - [Cloud sessions: quickstart](https://code.claude.com/docs/en/web-quickstart)
   Connecting GitHub, choosing a repository, permission modes in the cloud. Use for: lessons 1 and 5.
 - [Cloud sessions: full guide](https://code.claude.com/docs/en/claude-code-on-the-web)
@@ -20,6 +20,10 @@ The course is based on these sources. The monthly update reads them again.
   Use for: the phone tips.
 - [Claude Code desktop app: quickstart](https://code.claude.com/docs/en/desktop-quickstart)
   Use for: the fold-out in lesson 1 about working on your own computer.
+- [Scheduled tasks](https://code.claude.com/docs/en/routines)
+  Use for: optional lesson 8. Check that the repository still has to be chosen by hand.
+- [GitHub Pages: quickstart](https://docs.github.com/en/pages/quickstart)
+  Use for: optional lesson 7. Check whether the free plan still needs a public repository.
 - [Creating a repository on GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
   Names of the options. Use for: lesson 1.
 - [Permission modes](https://code.claude.com/docs/en/permission-modes)

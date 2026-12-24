@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep it healthy | Build your own ideas with Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">All lessons</a>
+<ol class="steps" aria-label="Optional lessons">
+<li><a href="0006-plan-a-huge-idea.html" title="Plan a huge idea">6</a></li>
+<li><a href="0007-put-it-online.html" title="Put it online">7</a></li>
+<li><a href="0008-let-claude-work-alone.html" title="Let Claude work alone">8</a></li>
+<li><a href="0009-keep-it-healthy.html" title="Keep it healthy" aria-current="page">9</a></li>
+</ol>
+<a href="../../reference/en/cheat-sheet.html">Cheat sheet</a>
+<a href="../it/0009-keep-it-healthy.html" hreflang="it" lang="it">Italiano</a>
+</nav>
+<main>
+<h1>Keep it healthy</h1>
+<p class="goal">At the end of this lesson, your project stays easy to change, and Claude repeats fewer mistakes.</p>
+
+<div class="quiz">
+<p>From lesson 1: what is CLAUDE.md for?</p>
+<button type="button">Keeping a list of your tickets</button>
+<button type="button" data-right>Reminding Claude of what you want</button>
+<button type="button">Saving the old versions of files</button>
+<p class="why" hidden>Claude reads it at the start of every session. In this lesson you improve it.</p>
+</div>
+<h2>When you repeat yourself</h2>
+<p>If you tell Claude the same thing twice, write it down once:</p>
+<pre><code>Add this to CLAUDE.md: always write amounts in euros, with two decimals.</code></pre>
+<p>Keep the file short. Claude reads all of it every time, so remove what is no longer true.</p>
+<h2>After a difficult session</h2>
+<p>Did Claude get lost, or make the same mistake again and again? Before you leave that session, type <code>/retro</code>. Claude <a href="https://www.aihero.dev/skills-retro">looks back at what went wrong</a> and suggests how to avoid it next time. It changes nothing until you choose. Then ask:</p>
+<pre><code>Explain each suggestion in simple words, and tell me which ones you would do.</code></pre>
+<p>Say yes to those you understand, then put it on main.</p>
+<h2>When every small change breaks something</h2>
+<p>It happens to projects that grow. In a new session, type <code>/improve-codebase-architecture</code>. Claude <a href="https://www.aihero.dev/skills-improve-codebase-architecture">studies the project</a> and prepares a report with the parts to tidy up. The report is technical, so ask:</p>
+<pre><code>Give me a link to the report. Explain it in simple words, and tell me which one you would start with.</code></pre>
+<p>Do one at a time. You won't see a difference on the page: the next changes will be easier.</p>
+<h2>Look at old versions</h2>
+<p>main remembers everything you put there:</p>
+<pre><code>Show me the last ten versions on main, in simple words.</code></pre>
+<p>To go back further than the last one, name the version you want, and ask what you will lose first.</p>
+<h2>Check yourself</h2>
+<div class="quiz">
+<p>Every small change breaks something else. What do you type?</p>
+<button type="button">/wait-what in a new session</button>
+<button type="button">/grill-me in a new session</button>
+<button type="button" data-right>/improve-codebase-architecture in a new session</button>
+<p class="why" hidden>It finds the parts of the project that make changes difficult.</p>
+</div>
+<div class="end">
+<p><strong>Best source for this lesson:</strong> <a href="https://www.aihero.dev/skills-retro">Matt Pocock's guide to retro</a>.</p>
+<p><b>Something unclear?</b> Copy the sentence into Claude and write <code>Explain this with an example about my project.</code> Claude is also your teacher.</p>
+</div>
+
+<a class="next" href="../../reference/en/cheat-sheet.html">Open the cheat sheet</a>
+</main>
+<footer>Unofficial course, not made by Anthropic or Matt Pocock.</footer>
+</body>
+</html>

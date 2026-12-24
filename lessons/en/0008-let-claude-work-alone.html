@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Let Claude work alone | Build your own ideas with Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">All lessons</a>
+<ol class="steps" aria-label="Optional lessons">
+<li><a href="0006-plan-a-huge-idea.html" title="Plan a huge idea">6</a></li>
+<li><a href="0007-put-it-online.html" title="Put it online">7</a></li>
+<li><a href="0008-let-claude-work-alone.html" title="Let Claude work alone" aria-current="page">8</a></li>
+<li><a href="0009-keep-it-healthy.html" title="Keep it healthy">9</a></li>
+</ol>
+<a href="../../reference/en/cheat-sheet.html">Cheat sheet</a>
+<a href="../it/0008-let-claude-work-alone.html" hreflang="it" lang="it">Italiano</a>
+</nav>
+<main>
+<h1>Let Claude work alone</h1>
+<p class="goal">At the end of this lesson, Claude can build a whole plan, or repeat a job every month, while you do something else.</p>
+
+<div class="quiz">
+<p>From lesson 5: which mode is right for long work while you're away?</p>
+<button type="button">Plan, which explains and then waits</button>
+<button type="button">Accept edits, which still sometimes asks</button>
+<button type="button" data-right>Auto, which works and checks itself</button>
+<p class="why" hidden>It's the right mode for everything in this lesson.</p>
+</div>
+<h2>Build all the tickets at once</h2>
+<p>After <code>/to-tickets</code>, you can skip the one-by-one. Start a new session, choose <strong>Auto</strong> and type:</p>
+<pre><code>/implement-spec spec 1</code></pre>
+<p>Use the number of your spec. Claude gives <a href="https://www.aihero.dev/skills-implement-spec">each ticket to a helper</a>, puts the pieces together and reviews the result. It can take a long time and use a lot of your limit. When it finishes:</p>
+<pre><code>Give me a link, and tell me what to try for each ticket.</code></pre>
+<p>If it's good, put it on main.</p>
+<h2>Work on two things at the same time</h2>
+<p>Each session has its own copy of the project, so you can open two. Choose things that don't touch each other, like the look of one page and a new page. When both are ready, put one on main. Then, in the other session:</p>
+<pre><code>Put it on main, and tell me if something clashes with what is already there.</code></pre>
+<h2>Repeat a job automatically</h2>
+<p>A <a href="https://code.claude.com/docs/en/routines">scheduled task</a> sends Claude the same message every week or every month.</p>
+<ol class="do">
+<li>Open <a href="https://claude.ai/code/routines">your scheduled tasks</a> and click <strong>New task</strong>.</li>
+<li>Write a message that makes sense on its own, because Claude won't remember your conversations. For example: <code>Add next month to the chores calendar, with the same rules as this month. Check it, then put it on main.</code></li>
+<li>Choose when it runs.</li>
+<li><strong>Choose your repository.</strong> Without it, Claude can't open your project. If you see <strong>Connectors</strong>, remove the ones the job doesn't need.</li>
+<li>Create it, click <strong>Run now</strong> and read what Claude did. Do this once with every new task.</li>
+</ol>
+<p>Nobody checks the result before it's on main, so start with small jobs. Every run also uses your limit.</p>
+<h2>Check yourself</h2>
+<div class="quiz">
+<p>Your scheduled task says it can't open the project. What do you check?</p>
+<button type="button" data-right>The repository in the task's settings</button>
+<button type="button">The length of the task's message</button>
+<button type="button">The computer, which must stay on</button>
+<p class="why" hidden>The task runs in the cloud, so your computer doesn't matter. The repository does.</p>
+</div>
+<div class="end">
+<p><strong>Best source for this lesson:</strong> <a href="https://code.claude.com/docs/en/routines">the official guide to scheduled tasks</a>.</p>
+<p><b>Something unclear?</b> Copy the sentence into Claude and write <code>Explain this with an example about my project.</code> Claude is also your teacher.</p>
+</div>
+
+<a class="next" href="0009-keep-it-healthy.html">Next optional lesson: Keep it healthy</a>
+</main>
+<footer>Keep the <a href="../../reference/en/cheat-sheet.html">cheat sheet</a> open while you work. Unofficial course, not made by Anthropic or Matt Pocock.</footer>
+</body>
+</html>

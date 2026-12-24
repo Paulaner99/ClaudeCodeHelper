@@ -9,7 +9,9 @@ const path = require('node:path');
 const { chromium } = require('playwright');
 
 const ROOT = path.join(__dirname, '..');
-const WORDS = [2400, 4800]; // 15 to 30 minutes at 160 words a minute
+const CORE = 5; // lessons 1 to 5 are the course, the others are optional
+const WORDS = [2400, 4800]; // the course: 15 to 30 minutes at 160 words a minute
+const OPTIONAL_WORDS = 640; // each optional lesson: 4 minutes at most
 const MAX_PDF_PAGES = 2;
 const PLUGIN = 'mattpocock-skills';
 const MARKETPLACE = 'https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/.claude-plugin/marketplace.json';
@@ -86,8 +88,12 @@ function checkLanguages() {
 
 function checkLessons() {
   for (const lang of ['en', 'it']) {
-    const total = lessons[lang].reduce((sum, page) => sum + count(textOf(mainOf(read(page)))), 0);
-    check(total >= WORDS[0] && total <= WORDS[1], `the ${lang} lessons have ${total} words, expected ${WORDS.join(' to ')}`);
+    for (const page of lessons[lang].slice(CORE)) {
+      const words = count(textOf(mainOf(read(page))));
+      check(words <= OPTIONAL_WORDS, `${page} has ${words} words, the limit is ${OPTIONAL_WORDS}`);
+    }
+    const total = lessons[lang].slice(0, CORE).reduce((sum, page) => sum + count(textOf(mainOf(read(page)))), 0);
+    check(total >= WORDS[0] && total <= WORDS[1], `the ${lang} course has ${total} words, expected ${WORDS.join(' to ')}`);
     console.log(`${lang}: ${total} words, about ${Math.round(total / 160)} minutes`);
   }
   for (const page of pages) {

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fai lavorare Claude da solo | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<ol class="steps" aria-label="Lezioni facoltative">
+<li><a href="0006-plan-a-huge-idea.html" title="Pianifica un&#x27;idea enorme">6</a></li>
+<li><a href="0007-put-it-online.html" title="Mettilo online">7</a></li>
+<li><a href="0008-let-claude-work-alone.html" title="Fai lavorare Claude da solo" aria-current="page">8</a></li>
+<li><a href="0009-keep-it-healthy.html" title="Tienilo in salute">9</a></li>
+</ol>
+<a href="../../reference/it/cheat-sheet.html">Scheda rapida</a>
+<a href="../en/0008-let-claude-work-alone.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>Fai lavorare Claude da solo</h1>
+<p class="goal">Alla fine di questa lezione Claude può costruire un piano intero, o ripetere un lavoro ogni mese, mentre tu fai altro.</p>
+
+<div class="quiz">
+<p>Dalla lezione 5: quale modalità va bene per un lavoro lungo mentre fai altro?</p>
+<button type="button">Plan, che spiega e poi aspetta</button>
+<button type="button">Accept edits, che ogni tanto chiede</button>
+<button type="button" data-right>Auto, che lavora e si controlla</button>
+<p class="why" hidden>È la modalità giusta per tutto quello che trovi in questa lezione.</p>
+</div>
+<h2>Costruisci tutti i ticket insieme</h2>
+<p>Dopo <code>/to-tickets</code> puoi evitare di farli uno per uno. Inizia una nuova sessione, scegli <strong>Auto</strong> e scrivi:</p>
+<pre><code>/implement-spec spec 1</code></pre>
+<p>Usa il numero della tua spec. Claude affida <a href="https://www.aihero.dev/skills-implement-spec">ogni ticket a un aiutante</a>, mette insieme i pezzi e rivede il risultato. Può volerci molto tempo e può consumare molto del tuo limite. Quando ha finito:</p>
+<pre><code>Dammi un link, e dimmi cosa provare per ogni ticket.</code></pre>
+<p>Se va bene, mettilo su main.</p>
+<h2>Lavora su due cose insieme</h2>
+<p>Ogni sessione ha la sua copia del progetto, quindi puoi aprirne due. Scegli cose che non si toccano, come l'aspetto di una pagina e una pagina nuova. Quando sono pronte tutte e due, mettine una su main. Poi, nell'altra sessione:</p>
+<pre><code>Mettilo su main, e dimmi se qualcosa si scontra con quello che c&#39;è già.</code></pre>
+<h2>Ripeti un lavoro in automatico</h2>
+<p>Un'<a href="https://code.claude.com/docs/it/routines">attività pianificata</a> manda a Claude lo stesso messaggio ogni settimana o ogni mese.</p>
+<ol class="do">
+<li>Apri <a href="https://claude.ai/code/routines">le tue attività pianificate</a> e clicca su <strong>New task</strong>.</li>
+<li>Scrivi un messaggio che si capisca da solo, perché Claude non ricorda le vostre conversazioni. Per esempio: <code>Aggiungi il prossimo mese al calendario dei turni, con le stesse regole di questo mese. Controllalo, poi mettilo su main.</code></li>
+<li>Scegli quando deve partire.</li>
+<li><strong>Scegli il tuo repository.</strong> Senza, Claude non può aprire il progetto. Se vedi <strong>Connectors</strong>, togli quelli che al lavoro non servono.</li>
+<li>Creala, clicca su <strong>Run now</strong> e leggi cosa ha fatto Claude. Fallo una volta con ogni nuova attività.</li>
+</ol>
+<p>Nessuno controlla il risultato prima che arrivi su main, quindi inizia con lavori piccoli. Anche ogni esecuzione consuma il tuo limite.</p>
+<h2>Mettiti alla prova</h2>
+<div class="quiz">
+<p>L'attività pianificata dice che non riesce ad aprire il progetto. Cosa controlli?</p>
+<button type="button" data-right>Il repository nelle impostazioni dell'attività pianificata</button>
+<button type="button">La lunghezza del messaggio che manda</button>
+<button type="button">Il computer, che deve restare acceso</button>
+<p class="why" hidden>L'attività gira nel cloud, quindi il tuo computer non conta. Il repository sì.</p>
+</div>
+<div class="end">
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://code.claude.com/docs/it/routines">la guida ufficiale alle attività pianificate</a>.</p>
+<p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
+</div>
+
+<a class="next" href="0009-keep-it-healthy.html">Prossima lezione facoltativa: Tienilo in salute</a>
+</main>
+<footer>Tieni aperta la <a href="../../reference/it/cheat-sheet.html">scheda rapida</a> mentre lavori. Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>
