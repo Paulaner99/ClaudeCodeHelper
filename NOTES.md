@@ -1,5 +1,10 @@
 # Notes for whoever updates this course
 
+## Decisions
+- Cloud sessions with GitHub are the main path. Working on your own computer is only a fold-out in lesson 1.
+- Tickets live in GitHub Issues, so people use the number Claude gives them: the spec has a number too.
+- One habit is repeated everywhere: "put it on main" before leaving a session.
+
 ## Style
 - The readers are not technical. Short sentences, everyday words, and a technical word only if they will meet it on screen.
 - Italian is written as Italian, not translated word for word, and avoids assuming the reader's gender. App buttons keep their English names, because that is what people see.

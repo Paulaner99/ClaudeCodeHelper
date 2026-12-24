@@ -22,11 +22,11 @@
 </nav>
 <main>
 <h1>Preparati</h1>
-<p class="goal">Alla fine di questa lezione Claude Code è sul tuo computer e sa come intervistarti.</p>
+<p class="goal">Alla fine di questa lezione il tuo primo progetto è aperto in Claude Code, e Claude sa come intervistarti.</p>
 
 <p>Hai un'idea: "Vorrei una piccola app che…". Questo corso ti mostra come trasformarla in qualcosa che funziona. Non dovrai leggere né scrivere codice. Dovrai rispondere a domande, fare scelte e provare il risultato.</p>
 <h2>Cosa userai</h2>
-<p><strong>Claude Code</strong> è un'intelligenza artificiale che costruisce cose sul tuo computer. Tu scrivi in italiano normale. Claude crea i file, esegue i programmi e corregge gli errori.</p>
+<p><strong>Claude Code</strong> è un'intelligenza artificiale che costruisce cose per te. Tu scrivi in italiano normale. Claude crea i file, esegue i programmi e corregge gli errori. Lavora nel cloud, su un computer che non è il tuo. Quindi non devi installare niente, puoi usare il telefono e puoi chiudere il portatile mentre costruisce.</p>
 <p>Ha un punto debole. Se dici solo "fammi un'app per dividere le spese", deve indovinare tutto quello che non hai detto. Il risultato sembra bello, ma non è quello che volevi. È <a href="https://github.com/mattpocock/skills#1-the-agent-didnt-do-what-i-want">il motivo più comune per cui questi progetti vanno storti</a>.</p>
 <p>Le <strong>skill</strong> risolvono questo problema. Una skill è un metodo di lavoro già pronto, e la avvii scrivendo <code>/</code> e il suo nome. Le skill di questo corso le ha scritte Matt Pocock, sviluppatore e insegnante, per i professionisti. Fanno lavorare Claude in quest'ordine:</p>
 <ol class="path">
@@ -36,32 +36,42 @@
 <li><b>Prova</b> Tu dici cosa cambiare</li>
 </ol>
 <p>In ogni lezione, <code>il giallo è quello che scrivi tu</code>. Tutto il resto è solo da leggere.</p>
-<h2>Da fare una volta: installa</h2>
-<p>Ti servono un computer Mac, Windows o Linux e un <strong>piano Claude a pagamento</strong>. Il piano gratuito non include Claude Code (<a href="https://claude.com/pricing">confronta i piani</a>).</p>
+<h2>Tre parole da conoscere</h2>
+<ul>
+<li><strong>Repository</strong>: la casa di un progetto. Sta su GitHub, un sito che conserva i progetti e ne ricorda ogni versione.</li>
+<li><strong>Sessione</strong>: una conversazione con Claude. Claude lavora su una copia del tuo progetto.</li>
+<li><strong>main</strong>: la versione buona del tuo progetto. Ogni nuova sessione parte da lì.</li>
+</ul>
+<h2>Da fare una volta sola</h2>
+<p>Ti serve un <strong>piano Claude a pagamento</strong>. Il piano gratuito non include Claude Code (<a href="https://claude.com/pricing">confronta i piani</a>).</p>
 <ol class="do">
-<li><strong>Scarica l'app</strong> da <a href="https://claude.com/download">claude.com/download</a>, aprila e accedi. Poi clicca su <strong>Code</strong> in alto nella barra laterale.</li>
-<li><strong>Crea una cartella vuota</strong> per il tuo progetto, per esempio "spese-viaggio". Claude può leggere e modificare quello che c'è nella cartella che apri, quindi non metterci documenti privati.</li>
-<li><strong>Apri la cartella in Claude.</strong> Sotto la casella di testo scegli <strong>Local</strong> (vuol dire "su questo computer"), poi <strong>Open folder…</strong>, e seleziona la tua cartella. I pulsanti si spostano un po' da una versione all'altra, quindi cerca i nomi.</li>
-<li><strong>Installa le skill.</strong> Clicca su <strong>+</strong> accanto alla casella di testo, poi su <strong>Add plugins</strong> (oppure <strong>Plugins</strong> e poi <strong>Browse plugins</strong>). Cerca "mattpocock-skills" e installalo per il tuo account utente. Così funziona in tutti i tuoi progetti.</li>
-<li><strong>Controlla.</strong> Scrivi <code>/grill</code> nella casella di testo. Nell'elenco dovresti vedere "grill-with-docs". Se non c'è, clicca su <strong>+ New</strong> per iniziare una nuova sessione.</li>
+<li><strong>Crea un account GitHub</strong> su <a href="https://github.com/signup">github.com/signup</a>. È gratis.</li>
+<li><strong>Collegalo a Claude.</strong> Apri <a href="https://claude.ai/code">claude.ai/code</a>, accedi e collega GitHub quando te lo chiede. Poi <a href="https://github.com/apps/claude/installations/new">installa l'app di Claude su GitHub</a>, così Claude può aprire i tuoi progetti privati. Se usi questo account solo per questi progetti, scegli <strong>All repositories</strong>.</li>
+<li><strong>Aggiungi le skill.</strong> Apri <a href="https://claude.ai/customize/plugins">i tuoi plugin di Claude</a>, cerca "mattpocock-skills" e clicca su <strong>Add</strong>. Così funziona in tutti i tuoi progetti. (Non c'è? Vedi la lezione 5.)</li>
 </ol>
-<p>Per usare una skill, scrivi <code>/</code> e le prime lettere, sceglila dall'elenco, aggiungi il tuo messaggio e premi Invio. Nell'elenco il nome può essere più lungo, come "mattpocock-skills:grill-with-docs". È la stessa skill.</p>
-<details>
-<summary>Preferisci il terminale?</summary>
-<p>Installa Claude Code su Mac o Linux:</p>
-<pre><code>curl -fsSL https://claude.ai/install.sh | bash</code></pre>
-<p>Oppure su Windows, in PowerShell:</p>
-<pre><code>irm https://claude.ai/install.ps1 | iex</code></pre>
-<p>Vai nella cartella del progetto, scrivi <code>claude</code> e accedi. Poi installa le skill:</p>
-<pre><code>/plugin install mattpocock-skills@claude-plugins-official</code></pre>
-</details>
 <h2>Da fare per ogni nuovo progetto</h2>
-<p>Per prima cosa manda questo messaggio:</p>
-<pre><code>Non so programmare. Parlami sempre in italiano, con parole semplici, e spiegami ogni termine tecnico. Scrivilo in un file CLAUDE.md così te lo ricordi. Poi configura Git in questa cartella, così abbiamo dei punti di salvataggio. Se manca qualcosa sul mio computer, guidami un passo alla volta.</code></pre>
-<p>CLAUDE.md è un promemoria che Claude legge all'inizio di ogni sessione. Git è lo strumento che crea i punti di salvataggio: momenti a cui puoi tornare se qualcosa si rompe.</p>
+<ol class="do">
+<li><strong>Crea il suo repository</strong> su <a href="https://github.com/new?visibility=private">github.com/new</a>. Dagli un nome breve, come "spese-viaggio". Controlla che ci sia scritto <strong>Private</strong> e attiva <strong>Add README</strong>, così non è vuoto.</li>
+<li><strong>Inizia una sessione.</strong> Torna su <a href="https://claude.ai/code">claude.ai/code</a> e scegli il tuo repository sotto la casella di testo. I pulsanti si spostano un po' da una versione all'altra, quindi cerca i nomi. Sul telefono usa la scheda <strong>Code</strong> dell'app Claude.</li>
+<li><strong>Manda questo primo messaggio:</strong></li>
+</ol>
+<pre><code>Non so programmare. Parlami sempre in italiano, con parole semplici, e spiegami ogni termine tecnico. Quando qualcosa è pronto da provare, pubblicalo come artifact privato e dammi il link. Quando dico &quot;mettilo su main&quot;, unisci il tuo lavoro al branch main, così la mia prossima sessione parte da lì. Scrivi tutto questo in un file CLAUDE.md, così te lo ricordi sempre.</code></pre>
+<p>CLAUDE.md è un promemoria che Claude legge all'inizio di ogni sessione. Un artifact è una pagina web privata dove puoi vedere e provare quello che Claude ha costruito.</p>
 <p>Poi scrivi:</p>
 <pre><code>/setup-matt-pocock-skills</code></pre>
-<p>Claude ti fa qualche domanda. Quando chiede dove tenere i ticket (l'"issue tracker"), rispondi <code>local markdown</code>. Diventano semplici file nella tua cartella e non ti serve un altro account. Per tutto il resto, di' sì al consiglio.</p>
+<p>Se scrivi <code>/</code> e la skill non è nell'elenco, inizia una nuova sessione. Nell'elenco il nome può essere più lungo, come "mattpocock-skills:setup-matt-pocock-skills". È la stessa skill. Claude ti fa qualche domanda: le risposte consigliate vanno bene per te, quindi di' semplicemente sì. Così anche il piano e i pezzi del lavoro staranno su GitHub, accanto al tuo progetto.</p>
+<p>Infine salva la preparazione:</p>
+<pre><code>Mettilo su main.</code></pre>
+<details>
+<summary>Preferisci lavorare sul tuo computer?</summary>
+<p>Puoi farlo, senza GitHub. <a href="https://code.claude.com/docs/it/desktop-quickstart">Installa l'app Claude</a>, apri <strong>Code</strong>, scegli <strong>Local</strong> e una cartella vuota, senza niente di privato dentro. Aggiungi le skill nello stesso modo. Poi:</p>
+<ul>
+<li>Nel primo messaggio, al posto della parte su main scrivi <code>Configura Git in questa cartella, così abbiamo dei punti di salvataggio.</code></li>
+<li>Quando Claude chiede dove tenere i ticket, rispondi <code>local markdown</code></li>
+<li>Quando il corso dice "mettilo su main", scrivi <code>Crea un punto di salvataggio.</code></li>
+</ul>
+<p>Il progetto è solo sul tuo computer, quindi tieni una copia da un'altra parte.</p>
+</details>
 <h2>Mettiti alla prova</h2>
 <div class="quiz">
 <p>Scrivi solo "fammi un'app per dividere le spese". Cosa succede di solito?</p>
@@ -71,14 +81,14 @@
 <p class="why" hidden>Riempie i vuoti tirando a indovinare. Per questo qui ogni idea parte da un'intervista.</p>
 </div>
 <div class="quiz">
-<p>Quale cartella apri in Claude per un nuovo progetto?</p>
-<button type="button">Documenti, così c'è già tutto dentro</button>
-<button type="button" data-right>Una nuova, senza niente di privato</button>
-<button type="button">Il desktop, così la trovo subito</button>
-<p class="why" hidden>Claude può leggere e modificare quello che c'è dentro. Un progetto, una cartella, niente di privato.</p>
+<p>Da dove parte una nuova sessione?</p>
+<button type="button">Dall'ultima sessione che hai chiuso tu</button>
+<button type="button" data-right>Da quello che è su main</button>
+<button type="button">Dai file sul tuo computer personale</button>
+<p class="why" hidden>Se una cosa non è su main, la prossima sessione non sa che esiste.</p>
 </div>
 <div class="end">
-<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://code.claude.com/docs/it/desktop-quickstart">la guida ufficiale all'app desktop</a>.</p>
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://code.claude.com/docs/it/web-quickstart">la guida ufficiale alle sessioni cloud</a>.</p>
 <p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
 </div>
 

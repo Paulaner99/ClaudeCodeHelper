@@ -31,8 +31,9 @@
 <button type="button" data-right>I open it and try it</button>
 <p class="why" hidden>Claude can say "done" and be wrong. Trust what you tried.</p>
 </div>
-<h2>How much Claude can do without asking</h2>
-<p>Under the text box you can choose a <a href="https://code.claude.com/docs/en/permission-modes">permission mode</a>:</p>
+<h2>What Claude can touch</h2>
+<p>In a cloud session, Claude works on a separate computer, not on yours. It sees your repository and what you write or attach. If it asks to use a folder on your computer, you can say no: these projects don't need it.</p>
+<p>You also choose a <a href="https://code.claude.com/docs/en/permission-modes">permission mode</a>, in the <strong>+</strong> menu next to the text box:</p>
 <table>
 <thead>
 <tr>
@@ -43,13 +44,13 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Manual</strong></td>
-<td>Asks before it changes a file or runs a command</td>
-<td>Your first day</td>
+<td><strong>Plan</strong></td>
+<td>Explains what it wants to do and waits for your yes</td>
+<td>When you're unsure</td>
 </tr>
 <tr>
 <td><strong>Accept edits</strong></td>
-<td>Changes files freely, still asks before most commands</td>
+<td>Does most of the work without asking</td>
 <td>Every day</td>
 </tr>
 <tr>
@@ -59,24 +60,24 @@
 </tr>
 </tbody>
 </table>
-<p>Leave <strong>Bypass permissions</strong> alone: it removes most of the protection.</p>
 <p>When Claude asks for permission and you don't understand, say no and ask:</p>
 <pre><code>What does this do, and what could go wrong?</code></pre>
 <h2>Four safety rules</h2>
 <ol>
 <li><strong>Never write passwords, card numbers or secret keys in the chat.</strong> If the project needs one, ask Claude how to store it safely.</li>
-<li><strong>Be careful with other people's data and money.</strong> A tool for yourself is fine. Before you put online something that collects personal data or payments, ask an experienced person to check it.</li>
-<li><strong>Keep a copy somewhere else.</strong> Save points are in the same folder, so if the computer breaks you lose them too.</li>
-<li><strong>Ask before you share.</strong> Write <code>What is the simplest way to send this to a friend, and what are the risks?</code> If the project is a single file, you can often just send the file.</li>
+<li><strong>Keep your repository private.</strong> If it's public, anyone can read everything in it, old versions included.</li>
+<li><strong>Be careful with other people's data and money.</strong> A tool for yourself is fine. Before you share something that collects personal data or payments, ask an experienced person to check it.</li>
+<li><strong>Ask before you share.</strong> Write <code>What will people see if I share this, and what are the risks?</code></li>
 </ol>
-<p>Your plan also has a <strong>usage limit</strong>. To see how much is left, click the small ring under the text box or next to your name. If you reach the limit, your files are safe: wait for the reset and continue.</p>
+<p>Your plan also has a <strong>usage limit</strong>. You can see how much is left in <a href="https://claude.ai/settings/usage">your Claude settings</a>. If you reach the limit, your work is safe: wait for the reset and continue.</p>
 <h2>When you're stuck</h2>
-<p><strong>The skill doesn't appear when I type <code>/</code>.</strong> Click <strong>+ New</strong> to start a new session. If it's still missing, check that "mattpocock-skills" is installed (lesson 1).</p>
+<p><strong>The skill doesn't appear when I type <code>/</code>.</strong> Start a new session. If it's still missing, look for "mattpocock-skills" in <a href="https://claude.ai/customize/plugins">your Claude plugins</a>. If it isn't there, click <strong>Add</strong>, then <strong>Add marketplace</strong>, and write <code>mattpocock/skills</code></p>
+<p><strong>My repository isn't in the list.</strong> Claude doesn't have access to it yet. <a href="https://github.com/apps/claude/installations/new">Give it access here</a>.</p>
+<p><strong>The new session doesn't know what we did.</strong> The work isn't on main. Open the old session, write <code>Put it on main.</code> and then start a new one.</p>
 <p><strong>There are too many questions.</strong> Write <code>Use your recommendations for the rest, and list them so I can check them.</code></p>
 <p><strong>Claude started building before we finished.</strong> Click the stop button and write <code>Stop. We are still in the interview.</code></p>
-<p><strong>It asks me to choose between CLAUDE.md and AGENTS.md.</strong> Choose CLAUDE.md.</p>
-<p><strong>I closed the app.</strong> Your files are in the folder and your sessions are in the sidebar. Open the last one and write <code>Where were we?</code></p>
-<p><strong>The project has become a mess.</strong> Go back to the last save point that worked, start a new session, and do a short interview only about the next piece.</p>
+<p><strong>I closed the page.</strong> Your sessions are in the sidebar at <a href="https://claude.ai/code">claude.ai/code</a>. Open the last one and write <code>Where were we?</code></p>
+<p><strong>The project has become a mess.</strong> Go back to the version on main, start a new session, and do a short interview only about the next piece.</p>
 <h2>Other skills, for when you need them</h2>
 <table>
 <thead>
@@ -122,11 +123,11 @@
 <p class="why" hidden>Saying no breaks nothing. Claude explains, and you can say yes afterwards.</p>
 </div>
 <div class="quiz">
-<p>You want to put online a page that collects your friends' addresses. What comes first?</p>
+<p>You want to share a page that collects your friends' addresses. What comes first?</p>
 <button type="button">Claude says that it is safe</button>
 <button type="button" data-right>An expert checks it is safe</button>
 <button type="button">Friends try it and like it</button>
-<p class="why" hidden>Those addresses belong to other people. A tool that only you use doesn't need this step.</p>
+<p class="why" hidden>Those addresses belong to other people. A page that only you use doesn't need this step.</p>
 </div>
 <h2>Now it's your turn</h2>
 <p>Build your first small idea, then <strong>show it to a friend</strong> and watch them use it without helping. You will learn more in those five minutes than from any course.</p>

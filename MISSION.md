@@ -4,9 +4,10 @@
 Friends who are not engineers or developers have ideas for small projects. With Claude Code and Matt Pocock's skills they can build them on their own, without learning to code.
 
 ## Success looks like
-- They install the app and the skills without help
+- They connect GitHub and Claude and add the skills without help
 - They turn a vague idea into a clear decision with `/grill-with-docs`
-- They build it, try it, and say what's wrong in a way Claude can fix
+- They build it, try it from a link, and say what's wrong in a way Claude can fix
+- They put finished work on main, so that nothing is lost between sessions
 - They know what not to share, and when to say no to Claude
 
 ## Constraints
@@ -17,4 +18,5 @@ Friends who are not engineers or developers have ideas for small projects. With 
 
 ## Out of scope
 - Learning to program
+- Git and GitHub beyond the three words in lesson 1: repository, session, main
 - Skills made for professional developers (code review, architecture, pull requests)

@@ -38,26 +38,28 @@
 <h2>Small idea: build it now</h2>
 <p>Stay in the <strong>same session</strong> and type:</p>
 <pre><code>/implement build what we just agreed</code></pre>
-<p>Claude writes the code, tests it, reviews its own work and makes a save point. It can take a while, and you don't have to watch. When it finishes, go to the next lesson.</p>
+<p>Claude writes the code, tests it, reviews its own work and saves it. It can take a while. You can close the page and come back later. When it finishes, go to the next lesson.</p>
 <h2>Big idea: plan, then one piece at a time</h2>
-<p>Two new words. A <strong>spec</strong> is the written description of what you are building. A <strong>ticket</strong> is one small piece of the work.</p>
+<p>Two new words. A <strong>spec</strong> is the written description of what you are building. A <strong>ticket</strong> is one small piece of the work. Claude keeps both in your repository on GitHub, under <strong>Issues</strong>, and each one has a number.</p>
 <p>First, still in the same session:</p>
 <ol class="do">
 <li><strong>Type <code>/to-spec</code>.</strong> Claude writes the spec from your conversation. It may ask a technical question about testing: ask for a simple explanation, then accept the recommendation.</li>
 <li><strong>Read the spec</strong> and compare it with your answers. <a href="https://www.aihero.dev/skills-grill-with-docs">Small details can get lost here</a>.</li>
 <li><strong>Type <code>/to-tickets</code>.</strong> Claude proposes a list of pieces and asks if it looks right. Check one thing: does each piece give you something you can open and try? If not, ask Claude to divide it differently.</li>
+<li><strong>Write <code>Put it on main, and give me the list of tickets with their numbers.</code></strong> The spec has a number too, so the first ticket is often number 2.</li>
 </ol>
 <p>Then, for each ticket:</p>
-<ol class="do" start="4">
-<li>Click <strong>+ New</strong> to start a <strong>new session</strong> in the same folder, and type <code>/implement ticket 1</code></li>
-<li>Try the result. If it's good, write <code>Ticket 1 works. Mark it as done.</code></li>
-<li>Start another new session for ticket 2, and so on.</li>
+<ol class="do" start="5">
+<li>Start a <strong>new session</strong> in the same repository, and type <code>/implement ticket 2</code> (use the number from your list).</li>
+<li>Try the result, as the next lesson explains.</li>
+<li>If it's good, write <code>Ticket 2 works. Put it on main and mark it as done.</code> Only then start a new session for the next one.</li>
 </ol>
 <h2>Same session or new session?</h2>
 <p>This is the rule that is easiest to get wrong:</p>
 <ul>
 <li><strong>From the interview to the tickets, stay in the same session.</strong> Many of your answers exist only in that conversation.</li>
-<li><strong>For each ticket, start a new session.</strong> Claude is <a href="https://www.aihero.dev/ai-coding-dictionary/smart-zone">sharper when a conversation is short</a>. The spec and the tickets are files in your folder, so nothing is lost.</li>
+<li><strong>For each ticket, start a new session.</strong> Claude is <a href="https://www.aihero.dev/ai-coding-dictionary/smart-zone">sharper when a conversation is short</a>.</li>
+<li><strong>Before you leave a session, put the work on main.</strong> Otherwise the next session won't find it.</li>
 </ul>
 <p>There is also <code>/implement-spec</code>, which builds all the tickets in one go. It's convenient, but you see the result only at the end. For your first project, go one ticket at a time.</p>
 <h2>Check yourself</h2>
@@ -65,15 +67,15 @@
 <p>The interview is over and your idea is big. Where do you type /to-spec?</p>
 <button type="button" data-right>In the same session as before</button>
 <button type="button">In a new session, starting fresh</button>
-<button type="button">In a new folder, starting fresh</button>
+<button type="button">In a new repository, starting fresh</button>
 <p class="why" hidden>Your answers are in that conversation. A new session wouldn't know them.</p>
 </div>
 <div class="quiz">
-<p>Ticket 1 works. What do you do for ticket 2?</p>
-<button type="button">Continue below, in the same session</button>
-<button type="button">Start a new folder, same session</button>
-<button type="button" data-right>Start a new session, same folder</button>
-<p class="why" hidden>The ticket is a file in the folder, so a fresh session has all it needs.</p>
+<p>Ticket 2 works. What do you say before you start the next one?</p>
+<button type="button">Nothing, the next session already knows</button>
+<button type="button">Delete this session and start over</button>
+<button type="button" data-right>Put it on main, it's done</button>
+<p class="why" hidden>New sessions start from main. If ticket 2 isn't there, ticket 3 is built without it.</p>
 </div>
 <div class="end">
 <p><strong>Best source for this lesson:</strong> <a href="https://www.aihero.dev/skills-ask-matt">Matt Pocock's map of the whole path</a>, from idea to finished project.</p>

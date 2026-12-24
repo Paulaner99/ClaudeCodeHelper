@@ -8,10 +8,20 @@ The course is based on these sources. The monthly update reads them again.
   What each skill really does. Use for: every skill the course teaches. Read the version people install today (`node tools/check.js` prints where it is), not the latest one in the repository.
 - [Matt Pocock's guides to each skill](https://www.aihero.dev/skills)
   When to use a skill, and what usually goes wrong. Use for: lessons 2, 3 and 4.
+- [Cloud sessions: quickstart](https://code.claude.com/docs/en/web-quickstart)
+  Connecting GitHub, choosing a repository, permission modes in the cloud. Use for: lessons 1 and 5.
+- [Cloud sessions: full guide](https://code.claude.com/docs/en/claude-code-on-the-web)
+  What a session can reach, and what happens when it's closed. Use for: lessons 1, 3 and 5.
+- [Artifacts](https://code.claude.com/docs/en/artifacts)
+  The private pages where people try what Claude built, and how to share them. Use for: lesson 4.
+- [Plugins on your Claude account](https://claude.com/docs/plugins/overview)
+  Adding the skills so that cloud sessions have them. Use for: lessons 1 and 5.
+- [Claude Code on mobile](https://code.claude.com/docs/en/mobile)
+  Use for: the phone tips.
 - [Claude Code desktop app: quickstart](https://code.claude.com/docs/en/desktop-quickstart)
-  Installing the app, plans, opening a folder. Use for: lesson 1.
-- [Claude Code desktop app: full guide](https://code.claude.com/docs/en/desktop)
-  Names of buttons, installing plugins, new sessions, usage ring. Use for: lessons 1, 3 and 5.
+  Use for: the fold-out in lesson 1 about working on your own computer.
+- [Creating a repository on GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
+  Names of the options. Use for: lesson 1.
 - [Permission modes](https://code.claude.com/docs/en/permission-modes)
   What Claude can do without asking. Use for: lesson 5.
 - [AI Coding Dictionary: smart zone](https://www.aihero.dev/ai-coding-dictionary/smart-zone)

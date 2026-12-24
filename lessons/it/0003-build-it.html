@@ -38,26 +38,28 @@
 <h2>Idea piccola: costruiscila subito</h2>
 <p>Resta nella <strong>stessa sessione</strong> e scrivi:</p>
 <pre><code>/implement costruisci quello che abbiamo appena deciso</code></pre>
-<p>Claude scrive il codice, lo prova, rivede il proprio lavoro e crea un punto di salvataggio. Può volerci un po', e non devi stare a guardare. Quando ha finito, passa alla prossima lezione.</p>
+<p>Claude scrive il codice, lo prova, rivede il proprio lavoro e lo salva. Può volerci un po'. Puoi chiudere la pagina e tornare più tardi. Quando ha finito, passa alla prossima lezione.</p>
 <h2>Idea grande: un piano, poi un pezzo alla volta</h2>
-<p>Due parole nuove. Una <strong>spec</strong> è la descrizione scritta di quello che stai costruendo. Un <strong>ticket</strong> è un piccolo pezzo del lavoro.</p>
+<p>Due parole nuove. Una <strong>spec</strong> è la descrizione scritta di quello che stai costruendo. Un <strong>ticket</strong> è un piccolo pezzo del lavoro. Claude li tiene tutti nel tuo repository su GitHub, alla voce <strong>Issues</strong>, e ognuno ha un numero.</p>
 <p>Prima, sempre nella stessa sessione:</p>
 <ol class="do">
 <li><strong>Scrivi <code>/to-spec</code>.</strong> Claude scrive la spec partendo dalla vostra conversazione. Può farti una domanda tecnica sulle prove: chiedi una spiegazione semplice, poi accetta il consiglio.</li>
 <li><strong>Leggi la spec</strong> e confrontala con le tue risposte. <a href="https://www.aihero.dev/skills-grill-with-docs">Qui qualche dettaglio può perdersi</a>.</li>
 <li><strong>Scrivi <code>/to-tickets</code>.</strong> Claude propone un elenco di pezzi e chiede se va bene. Controlla una cosa: ogni pezzo ti dà qualcosa che puoi aprire e provare? Se no, chiedi a Claude di dividerlo in un altro modo.</li>
+<li><strong>Scrivi <code>Mettilo su main, e dammi l'elenco dei ticket con i loro numeri.</code></strong> Anche la spec ha un numero, quindi il primo ticket è spesso il numero 2.</li>
 </ol>
 <p>Poi, per ogni ticket:</p>
-<ol class="do" start="4">
-<li>Clicca su <strong>+ New</strong> per iniziare una <strong>nuova sessione</strong> nella stessa cartella e scrivi <code>/implement ticket 1</code></li>
-<li>Prova il risultato. Se va bene, scrivi <code>Il ticket 1 funziona. Segnalo come fatto.</code></li>
-<li>Inizia un'altra sessione nuova per il ticket 2, e così via.</li>
+<ol class="do" start="5">
+<li>Inizia una <strong>nuova sessione</strong> nello stesso repository e scrivi <code>/implement ticket 2</code> (usa il numero del tuo elenco).</li>
+<li>Prova il risultato, come spiega la prossima lezione.</li>
+<li>Se va bene, scrivi <code>Il ticket 2 funziona. Mettilo su main e segnalo come fatto.</code> Solo dopo inizia una nuova sessione per il prossimo.</li>
 </ol>
 <h2>Stessa sessione o sessione nuova?</h2>
 <p>È la regola più facile da sbagliare:</p>
 <ul>
 <li><strong>Dall'intervista ai ticket, resta nella stessa sessione.</strong> Molte delle tue risposte esistono solo in quella conversazione.</li>
-<li><strong>Per ogni ticket, inizia una nuova sessione.</strong> Claude è <a href="https://www.aihero.dev/ai-coding-dictionary/smart-zone">più lucido quando la conversazione è breve</a>. La spec e i ticket sono file nella tua cartella, quindi non si perde niente.</li>
+<li><strong>Per ogni ticket, inizia una nuova sessione.</strong> Claude è <a href="https://www.aihero.dev/ai-coding-dictionary/smart-zone">più lucido quando la conversazione è breve</a>.</li>
+<li><strong>Prima di lasciare una sessione, metti il lavoro su main.</strong> Altrimenti la prossima sessione non lo trova.</li>
 </ul>
 <p>Esiste anche <code>/implement-spec</code>, che costruisce tutti i ticket in una volta. È comodo, ma vedi il risultato solo alla fine. Per il primo progetto, fai un ticket alla volta.</p>
 <h2>Mettiti alla prova</h2>
@@ -65,15 +67,15 @@
 <p>L'intervista è finita e l'idea è grande. Dove scrivi /to-spec?</p>
 <button type="button" data-right>Nella stessa sessione di prima, subito</button>
 <button type="button">In una sessione nuova, da zero</button>
-<button type="button">In una cartella nuova, da zero</button>
+<button type="button">In un repository nuovo, da zero</button>
 <p class="why" hidden>Le tue risposte sono in quella conversazione. Una sessione nuova non le conoscerebbe.</p>
 </div>
 <div class="quiz">
-<p>Il ticket 1 funziona. Cosa fai per il ticket 2?</p>
-<button type="button">Vado avanti nella stessa sessione</button>
-<button type="button">Nuova cartella, nella stessa sessione</button>
-<button type="button" data-right>Nuova sessione, nella stessa cartella</button>
-<p class="why" hidden>Il ticket è un file nella cartella, quindi una sessione nuova ha tutto quello che le serve.</p>
+<p>Il ticket 2 funziona. Cosa scrivi prima di iniziare il prossimo?</p>
+<button type="button">Niente, la prossima sessione sa già</button>
+<button type="button">Cancella questa sessione e ricomincia tutto</button>
+<button type="button" data-right>Mettilo su main, è a posto</button>
+<p class="why" hidden>Le nuove sessioni partono da main. Se il ticket 2 non è lì, il ticket 3 viene costruito senza.</p>
 </div>
 <div class="end">
 <p><strong>La fonte migliore per questa lezione:</strong> <a href="https://www.aihero.dev/skills-ask-matt">la mappa di tutto il percorso di Matt Pocock</a>, dall'idea al progetto finito (in inglese).</p>
