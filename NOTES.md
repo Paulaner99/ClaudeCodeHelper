@@ -5,7 +5,7 @@
 - Tickets live in GitHub Issues, so people use the number Claude gives them: the spec has a number too.
 - New projects start from the **New repository** button in the session's repository menu. The official docs didn't mention it in December 2026, so its absence there isn't a reason to remove it. github.com/new stays as the backup.
 - Readers start with their own idea, whatever its size. Don't tell them to pick a small one: lesson 2 sends huge ideas to `/wayfinder` and lesson 6.
-- Lessons 1 to 5 are the course. Lessons 6 to 9 are optional and can be read in any order. Lesson 6 leads to lesson 3, because lesson 2 sends people with a huge idea there. The cheat sheet covers only the course.
+- Lessons 1 to 5 are the course. Lessons 6 to 9 are optional and can be read in any order. Lesson 6 leads to lesson 3, because lesson 2 sends people with a huge idea there. The cheat sheet covers the course, plus one note on starting with `/wayfinder`.
 - One habit is repeated everywhere: "put it on main" before leaving a session.
 
 ## Style
@@ -21,5 +21,6 @@
 3. Compare them with the lessons and the cheat sheets. Change only what is now wrong, missing or misleading for a beginner. A better sentence is not a reason to change something.
 4. Add a new skill only if a non-developer needs it, and then remove something less useful. The course must stay short.
 5. Make every change in both languages, in the lessons and in the cheat sheets. If the number of minutes changes, update `index.html` and `README.md`.
-6. Update the "Last checked" line in `README.md` with today's date and the version, even if nothing else changed.
-7. Run `node tools/check.js` again. It must end with OK. If it doesn't and you can't fix it, publish nothing and say why.
+6. The checks can't see whether the steps make sense. After any change, read two paths from start to end, in the lessons and in the cheat sheet: a normal idea (`/grill-with-docs`, lessons 1 to 5) and a huge one (`/wayfinder`, lessons 1, 2, 6, 3, 4, 5). In each step, check which session the reader is in and where their answers are.
+7. Update the "Last checked" line in `README.md` with today's date and the version, even if nothing else changed.
+8. Run `node tools/check.js` again. It must end with OK. If it doesn't and you can't fix it, publish nothing and say why.

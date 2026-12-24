@@ -35,18 +35,19 @@
 <p>In the same session as the interview, ask:</p>
 <pre><code>Is this small enough to build in one go, or should we split it into pieces?</code></pre>
 <p>Then follow one of the two paths below.</p>
+<p><strong>Do you come from <code>/wayfinder</code>?</strong> Then your idea is big, and your answers are in the map. Go straight to "Big idea", in a new session, and give <code>/to-spec</code> the link to the map.</p>
 <h2>Small idea: build it now</h2>
 <p>Stay in the <strong>same session</strong> and type:</p>
 <pre><code>/implement build what we just agreed</code></pre>
 <p>Claude writes the code, tests it, reviews its own work and saves it. It can take a while. You can close the page and come back later. When it finishes, go to the next lesson.</p>
 <h2>Big idea: plan, then one piece at a time</h2>
 <p>Two new words. A <strong>spec</strong> is the written description of what you are building. A <strong>ticket</strong> is one small piece of the work. Claude keeps both in your repository on GitHub, under <strong>Issues</strong>, and each one has a number.</p>
-<p>First, still in the same session (if you come from <code>/wayfinder</code>, start a new one and give Claude the link to your map):</p>
+<p>First, still in the same session:</p>
 <ol class="do">
 <li><strong>Type <code>/to-spec</code>.</strong> Claude writes the spec from your conversation. It may ask a technical question about testing: ask for a simple explanation, then accept the recommendation.</li>
 <li><strong>Read the spec</strong> and compare it with your answers. <a href="https://www.aihero.dev/skills-grill-with-docs">Small details can get lost here</a>.</li>
 <li><strong>Type <code>/to-tickets</code>.</strong> Claude proposes a list of pieces and asks if it looks right. Check one thing: does each piece give you something you can open and try? If not, ask Claude to divide it differently.</li>
-<li><strong>Write <code>Put it on main, and give me the list of tickets with their numbers.</code></strong> The spec has a number too, so the first ticket is often number 2.</li>
+<li><strong>Write <code>Put it on main, and give me the list of tickets with their numbers.</code></strong> The spec has a number too, so the first ticket is often number 2. After <code>/wayfinder</code> the numbers are higher, because the map and its questions have theirs.</li>
 </ol>
 <p>Then, for each ticket:</p>
 <ol class="do" start="5">
@@ -57,14 +58,14 @@
 <h2>Same session or new session?</h2>
 <p>This is the rule that is easiest to get wrong:</p>
 <ul>
-<li><strong>From the interview to the tickets, stay in the same session.</strong> Many of your answers exist only in that conversation.</li>
+<li><strong>From the interview to the tickets, stay in the same session.</strong> Many of your answers exist only in that conversation. (Only <code>/wayfinder</code> is different, because it writes them in the map.)</li>
 <li><strong>For each ticket, start a new session.</strong> Claude is <a href="https://www.aihero.dev/ai-coding-dictionary/smart-zone">sharper when a conversation is short</a>.</li>
 <li><strong>Before you leave a session, put the work on main.</strong> Otherwise the next session won't find it.</li>
 </ul>
 <p>There is also <code>/implement-spec</code>, which builds all the tickets in one go. It's convenient, but you see the result only at the end. For your first project, go one ticket at a time. (More in <a href="0008-let-claude-work-alone.html">optional lesson 8</a>.)</p>
 <h2>Check yourself</h2>
 <div class="quiz">
-<p>The interview is over and your idea is big. Where do you type /to-spec?</p>
+<p>The /grill-with-docs interview is over and your idea is big. Where do you type /to-spec?</p>
 <button type="button" data-right>In the same session as before</button>
 <button type="button">In a new session, starting fresh</button>
 <button type="button">In a new repository, starting fresh</button>

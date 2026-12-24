@@ -126,7 +126,7 @@ footer { font-size: 1rem; color: var(--soft); padding-top: 1rem; padding-bottom:
   p, ul, ol, table, pre { margin-bottom: 2mm; }
   li { margin-bottom: .7mm; }
   ul, ol { padding-left: 5mm; }
-  th, td { padding: 1.2mm 2.5mm 1.2mm 0; }
+  th, td { padding: 1mm 2.5mm 1mm 0; }
   pre { padding: 2mm 3mm; border-radius: 2.5mm 2.5mm .5mm 2.5mm; }
   tr, pre, li, .quiz { break-inside: avoid; }
   h2:has(+ .pair) { break-before: page; margin-top: 0; }
