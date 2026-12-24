@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'intervista | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<ol class="steps" aria-label="Lezioni">
+<li><a href="0001-get-ready.html" title="Preparati">1</a></li>
+<li><a href="0002-the-interview.html" title="L&#x27;intervista" aria-current="page">2</a></li>
+<li><a href="0003-build-it.html" title="Costruisci">3</a></li>
+<li><a href="0004-try-it-and-fix-it.html" title="Provalo e correggilo">4</a></li>
+<li><a href="0005-stay-in-control.html" title="Tieni il controllo">5</a></li>
+</ol>
+<a href="../../reference/it/cheat-sheet.html">Scheda rapida</a>
+<a href="../en/0002-the-interview.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>L'intervista</h1>
+<p class="goal">Alla fine di questa lezione la tua idea non è più vaga. È decisa, in dieci righe.</p>
+
+<p>Se devi ricordare una sola skill, ricorda <code>/grill-with-docs</code>. In inglese "to grill" vuol dire fare a qualcuno un sacco di domande, ed è quello che Claude fa con te.</p>
+<h2>Scegli la prima idea</h2>
+<p>Scegli qualcosa di <strong>piccolo, per te, che useresti questa settimana</strong>: una persona, un dispositivo, niente login, niente pagamenti. Per esempio:</p>
+<ul>
+<li>una pagina che divide le spese di viaggio</li>
+<li>un ricettario che ricalcola le quantità per il numero di ospiti</li>
+<li>un calendario dei turni per le faccende di casa</li>
+<li>un quiz sulle tabelline per tuo figlio o tua figlia</li>
+<li>una lista per la valigia che cambia con il tipo di viaggio</li>
+</ul>
+<h2>Inizia con due frasi</h2>
+<p>Di' cosa vuoi, per chi è e quale problema risolve. Claude ti fa poche domande numerate alla volta, ognuna con una risposta consigliata. Tu rispondi per numero, con parole tue. Più o meno così:</p>
+<div class="talk">
+<pre><code>/grill-with-docs Voglio una piccola pagina web per dividere le spese quando viaggio con gli amici. Alla fine vogliamo sapere chi deve dare soldi a chi.</code></pre>
+<div class="claude">
+<p><strong>Q1. Chi inserisce le spese?</strong> Una persona su un solo dispositivo, o ognuno dal proprio telefono?</p>
+<p>Consiglio: una persona su un solo dispositivo. È molto più semplice, e il resto si può aggiungere dopo.</p>
+<p><strong>Q2. Ogni spesa si divide in parti uguali?</strong> O qualcuno può pagare una quota più grande?</p>
+<p>Consiglio: in parti uguali, tra le persone che selezioni per quella spesa.</p>
+</div>
+<pre><code>1 sì. 2 sì, ma una coppia conta come una persona.</code></pre>
+</div>
+<p>Poi arriva il giro di domande successivo, finché non resta niente da indovinare.</p>
+<h2>Come rispondere bene</h2>
+<ul>
+<li><strong>"Sì" basta.</strong> Le domande sono scritte in modo che "sì" accetti il consiglio.</li>
+<li><strong>"Non lo so" è una buona risposta.</strong> Aggiungi: <code>Cosa cambia per me se scelgo l'una o l'altra?</code></li>
+<li><strong>Di' anche cosa non vuoi.</strong> Per esempio: <code>Niente account, niente password.</code></li>
+<li><strong>Tieni piccola la prima versione.</strong> Quando una domanda apre una grossa aggiunta, rispondi: <code>Non nella prima versione.</code></li>
+<li><strong>Per il primo progetto, aggiungi:</strong> <code>Deve aprirsi con un doppio clic, senza account e senza servizi online.</code> Toglie molte complicazioni.</li>
+</ul>
+<h2>Quando ti perdi</h2>
+<p>Scrivi <code>/wait-what in italiano</code>. Claude rispiega il suo ultimo messaggio con parole più semplici. Usala tutte le volte che vuoi.</p>
+<p>Se non riesci a decidere senza vedere qualcosa, chiedi delle bozze veloci:</p>
+<pre><code>/prototype mostrami tre versioni molto diverse della pagina principale</code></pre>
+<p>Un prototipo serve per essere guardato, non per essere tenuto. Scegline uno e torna alle domande.</p>
+<h2>Come finisce</h2>
+<p>Claude dovrebbe iniziare a costruire solo dopo che hai confermato di essere d'accordo su tutto. Prima di confermare, chiedi:</p>
+<pre><code>Riassumi in dieci righe cosa abbiamo deciso, compreso quello che abbiamo lasciato fuori.</code></pre>
+<p>Leggi con calma. Cambiare idea adesso costa una frase, dopo costa molto di più.</p>
+<p>Nella cartella potresti trovare anche un nuovo file chiamato GLOSSARY.md. Contiene le parole del tuo progetto, così tu e Claude intendete la stessa cosa. Non devi farci niente.</p>
+<h2>Adesso prova tu</h2>
+<ol class="do">
+<li>Apri la cartella del progetto e scrivi <code>/grill-with-docs</code> e la tua idea.</li>
+<li>Rispondi finché Claude non ha più domande.</li>
+<li>Chiedi il riassunto in dieci righe e correggi quello che non va.</li>
+<li><strong>Lascia aperta questa sessione.</strong> La prossima lezione continua da qui.</li>
+</ol>
+<h2>Mettiti alla prova</h2>
+<div class="quiz">
+<p>Claude ti chiede una cosa e non hai idea di cosa rispondere. Cosa fai?</p>
+<button type="button">Scelgo a caso, poi vado avanti</button>
+<button type="button">Chiudo la sessione e ricomincio tutto</button>
+<button type="button" data-right>Chiedo prima cosa cambia per me</button>
+<p class="why" hidden>Decidi tu, ma Claude deve spiegarti la scelta partendo da quello che conta per te.</p>
+</div>
+<div class="quiz">
+<p>A metà intervista ti viene in mente una grossa funzione in più. Cosa dici?</p>
+<button type="button">Aggiungila adesso, già che ci siamo</button>
+<button type="button" data-right>Non nella prima versione, magari dopo</button>
+<button type="button">Fermati, cambiamo tutta l'idea da capo</button>
+<p class="why" hidden>Una prima versione piccola è pronta prima, e ti fa capire se quella funzione la vuoi davvero.</p>
+</div>
+<div class="end">
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://www.aihero.dev/skills-grill-with-docs">la guida di Matt Pocock a grill-with-docs</a> (in inglese). È scritta per sviluppatori, ma le domande alla fine sono utili a tutti.</p>
+<p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
+</div>
+
+<a class="next" href="0003-build-it.html">Prossima lezione: Costruisci</a>
+</main>
+<footer>Tieni aperta la <a href="../../reference/it/cheat-sheet.html">scheda rapida</a> mentre lavori. Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>

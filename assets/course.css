@@ -1,0 +1,134 @@
+/* One rule holds the course together: yellow marker = something you type. */
+@font-face { font-family: Atkinson; src: url(fonts/atkinson.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(fonts/atkinson-italic.woff2) format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: Bricolage; src: url(fonts/bricolage.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --paper: #ffffff;
+  --ink: #16392d;
+  --soft: #4d6a5f;
+  --claude: #e6f0ea;
+  --marker: #ffe45c;
+  --line: #c3d3ca;
+  --right: #17693f;
+  --wrong: #a8321f;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.6 Atkinson, "Segoe UI", Helvetica, Arial, sans-serif; }
+main, .bar, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3 { font-family: Bricolage, Atkinson, sans-serif; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 8vw, 3.9rem); font-weight: 800; letter-spacing: -.025em; margin: 2.5rem 0 1rem; }
+h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -.01em; margin: 3.25rem 0 .75rem; }
+h3 { font-size: 1.25rem; font-weight: 700; margin: 2rem 0 .5rem; }
+p, ul, ol, table, pre { margin: 0 0 1.1rem; }
+li { margin-bottom: .5rem; }
+li::marker { font-weight: 700; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* What you type */
+code { font: inherit; font-weight: 600; background: var(--marker); padding: .05em .3em; border-radius: .2em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+pre { font-family: inherit; background: var(--marker); padding: 1rem 1.15rem; border-radius: 1.1rem 1.1rem .2rem 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+pre code { padding: 0; background: none; font-weight: 500; }
+pre .copy { display: block; margin: .75rem 0 0; }
+.copy { font: inherit; font-size: .95rem; font-weight: 600; color: var(--ink); background: var(--paper); border: 1.5px solid var(--ink); border-radius: 2rem; padding: .3rem .95rem; cursor: pointer; }
+.copy:hover { background: var(--ink); color: var(--paper); }
+
+/* What Claude says */
+.claude { background: var(--claude); padding: 1rem 1.15rem .1rem; border-radius: 1.1rem 1.1rem 1.1rem .2rem; margin: 0 0 1.1rem; }
+.talk pre, .talk .claude { width: fit-content; max-width: 88%; }
+.talk pre { margin-left: auto; }
+.talk .copy { display: none; }
+
+/* Top bar */
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; padding-top: 1.1rem; font-size: 1rem; }
+.bar .home { font-weight: 700; text-decoration: none; margin-right: auto; }
+.steps { display: flex; gap: .4rem; list-style: none; margin: 0; padding: 0; }
+.steps li { margin: 0; }
+.steps a { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border: 1.5px solid var(--ink); border-radius: 50%; text-decoration: none; font-weight: 700; }
+.steps a:hover { background: var(--claude); }
+.steps [aria-current] { background: var(--ink); color: var(--paper); }
+.goal { font-size: 1.3rem; line-height: 1.45; margin-bottom: 2rem; }
+
+/* The path: interview, plan, build, try */
+.path { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1.5px solid var(--ink); border-radius: .5rem; }
+.path li { margin: 0; padding: .8rem .9rem; line-height: 1.35; font-size: 1rem; }
+.path li + li { border-left: 1.5px solid var(--ink); }
+.path b { display: block; font: 700 1.2rem/1.2 Bricolage, sans-serif; margin-bottom: .25rem; }
+
+/* Lists you tick off */
+.do { list-style-position: outside; }
+.do li { position: relative; }
+.do input { width: 1.15rem; height: 1.15rem; margin: 0 .5rem 0 0; vertical-align: -.15rem; accent-color: var(--ink); }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .9rem .6rem 0; border-bottom: 1px solid var(--line); line-height: 1.45; }
+th { font-weight: 700; border-bottom: 1.5px solid var(--ink); }
+td:first-child code, td:last-child code { white-space: nowrap; }
+details { border: 1.5px solid var(--line); border-radius: .5rem; padding: .8rem 1.1rem; margin-bottom: 1.1rem; }
+summary { cursor: pointer; font-weight: 700; }
+details[open] summary { margin-bottom: .8rem; }
+
+/* Quiz */
+.quiz { margin: 0 0 2.25rem; }
+.quiz > p:first-child { font-weight: 700; }
+.quiz button { display: block; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: .5rem; padding: .65rem 1rem; margin-bottom: .5rem; cursor: pointer; }
+.quiz button:hover:enabled { border-color: var(--ink); }
+.quiz button:disabled { cursor: default; }
+.quiz .is-right { border-color: var(--right); box-shadow: inset 0 0 0 1.5px var(--right); font-weight: 700; }
+.quiz .is-wrong { border-color: var(--wrong); color: var(--wrong); text-decoration: line-through; }
+.quiz .why { margin: .75rem 0 0; }
+
+.end { margin-top: 3.5rem; border-top: 1.5px solid var(--ink); padding-top: 1.5rem; }
+.next { display: block; background: var(--ink); color: var(--paper); border-radius: .5rem; padding: 1.1rem 1.3rem; text-decoration: none; font: 700 1.4rem/1.25 Bricolage, sans-serif; margin: 2rem 0 1rem; }
+.next:hover { background: #0d261d; }
+footer { font-size: 1rem; color: var(--soft); padding-top: 1rem; padding-bottom: 3rem; }
+
+/* Front page */
+.langs { max-width: 68rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; }
+.langs + footer { max-width: 68rem; }
+.langs h1 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); min-height: 3.4em; }
+.langs .lessons { padding-left: 1.4rem; }
+.langs .lessons a { font-weight: 600; }
+
+@media (max-width: 52rem) {
+  .langs { grid-template-columns: 1fr; }
+  .langs + footer { max-width: 68rem; }
+.langs h1 { min-height: 0; }
+  .langs section + section { border-top: 1.5px solid var(--ink); margin-top: 2rem; }
+}
+@media (max-width: 38rem) {
+  body { font-size: 1.0625rem; }
+  .path { grid-template-columns: 1fr; }
+  .path li + li { border-left: 0; border-top: 1.5px solid var(--ink); }
+  table, tbody, tr, td { display: block; }
+  thead { position: absolute; clip-path: inset(50%); }
+  tr { border-bottom: 1px solid var(--line); padding: .6rem 0; }
+  td { border: 0; padding: .1rem 0; }
+  td:empty { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Printing. The cheat sheet must fit on two A4 pages: tools/check.js measures it. */
+@page { size: A4; margin: 12mm 14mm; }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-size: 10.5pt; line-height: 1.42; }
+  main { max-width: none; padding: 0; }
+  .bar, .copy, .next, .screen, footer { display: none !important; }
+  h1 { font-size: 23pt; margin: 0 0 1.5mm; }
+  h2 { font-size: 14pt; margin: 5mm 0 1.6mm; break-after: avoid; }
+  h3 { font-size: 11pt; margin: 2.5mm 0 1mm; break-after: avoid; }
+  .goal { font-size: 11.5pt; margin-bottom: 2mm; }
+  p, ul, ol, table, pre { margin-bottom: 2mm; }
+  li { margin-bottom: .7mm; }
+  ul, ol { padding-left: 5mm; }
+  th, td { padding: 1.2mm 2.5mm 1.2mm 0; }
+  pre { padding: 2mm 3mm; border-radius: 2.5mm 2.5mm .5mm 2.5mm; }
+  tr, pre, li, .quiz { break-inside: avoid; }
+  h2:has(+ .pair) { break-before: page; margin-top: 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
+}

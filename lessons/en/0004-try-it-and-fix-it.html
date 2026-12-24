@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try it and fix it | Build your own ideas with Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">All lessons</a>
+<ol class="steps" aria-label="Lessons">
+<li><a href="0001-get-ready.html" title="Get ready">1</a></li>
+<li><a href="0002-the-interview.html" title="The interview">2</a></li>
+<li><a href="0003-build-it.html" title="Build it">3</a></li>
+<li><a href="0004-try-it-and-fix-it.html" title="Try it and fix it" aria-current="page">4</a></li>
+<li><a href="0005-stay-in-control.html" title="Stay in control">5</a></li>
+</ol>
+<a href="../../reference/en/cheat-sheet.html">Cheat sheet</a>
+<a href="../it/0004-try-it-and-fix-it.html" hreflang="it" lang="it">Italiano</a>
+</nav>
+<main>
+<h1>Try it and fix it</h1>
+<p class="goal">At the end of this lesson, you can say what's wrong in a way Claude can fix.</p>
+
+<div class="quiz">
+<p>From the last lesson: when do you use /to-spec and /to-tickets?</p>
+<button type="button">Always, even for very small ideas</button>
+<button type="button" data-right>Only when the idea is big</button>
+<button type="button">Only when something is already broken</button>
+<p class="why" hidden>A small idea goes straight from the interview to /implement, in the same session.</p>
+</div>
+<h2>Open it</h2>
+<pre><code>How do I open it? Open it for me.</code></pre>
+<p>If the project is a web page, Claude can show it right inside the app.</p>
+<p>Now use it like a very picky friend:</p>
+<ol class="do">
+<li>Leave a field empty.</li>
+<li>Write a huge number, then a very long name.</li>
+<li>Close it and open it again. Is your data still there?</li>
+<li>Use it for the real thing, with a real example from your life.</li>
+</ol>
+<h2>Say three things</h2>
+<p>When something is wrong, say <strong>what you did, what happened and what you expected</strong>:</p>
+<pre><code>I added a dinner of 60 euros, paid by Anna, split between three people. It says that Marco and Sara owe 30 each. I expected 20 each.</code></pre>
+<p>This is much more useful than "it doesn't work". A screenshot helps too: drag it into the text box.</p>
+<h2>What to do next</h2>
+<table>
+<thead>
+<tr>
+<th>What you found</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A small change: a colour, a text, a button</td>
+<td>Just ask for it in normal words</td>
+</tr>
+<tr>
+<td>Something is broken, and asking once didn't fix it</td>
+<td><code>/diagnosing-bugs</code> and the three things above</td>
+</tr>
+<tr>
+<td>A new feature</td>
+<td>Back to the interview: <code>/grill-with-docs</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>/diagnosing-bugs</code> is slow on purpose. It <a href="https://www.aihero.dev/skills-diagnosing-bugs">doesn't let Claude guess</a>: first it has to make the problem happen again, then it looks for the cause.</p>
+<h2>Save, or go back</h2>
+<p>When you like the result:</p>
+<pre><code>Make a save point.</code></pre>
+<p>When a change made things worse:</p>
+<pre><code>Go back to the last save point. First tell me what I will lose.</code></pre>
+<h2>Check yourself</h2>
+<div class="quiz">
+<p>Which message helps Claude the most?</p>
+<button type="button">It doesn't work at all, please fix it</button>
+<button type="button">The total looks wrong, please check it again</button>
+<button type="button" data-right>60 split in three: says 30, expected 20</button>
+<p class="why" hidden>It says what you did, what happened and what you expected.</p>
+</div>
+<div class="quiz">
+<p>Everything works, and you think of a new feature. What do you type?</p>
+<button type="button" data-right>/grill-with-docs and the new feature</button>
+<button type="button">/diagnosing-bugs and the new feature</button>
+<button type="button">/wait-what and the new feature</button>
+<p class="why" hidden>Every new feature starts with an interview, just like the first idea. This time it's shorter.</p>
+</div>
+<div class="end">
+<p><strong>Best source for this lesson:</strong> <a href="https://www.aihero.dev/skills-diagnosing-bugs">Matt Pocock's guide to diagnosing-bugs</a>.</p>
+<p><b>Something unclear?</b> Copy the sentence into Claude and write <code>Explain this with an example about my project.</code> Claude is also your teacher.</p>
+</div>
+
+<a class="next" href="0005-stay-in-control.html">Next lesson: Stay in control</a>
+</main>
+<footer>Keep the <a href="../../reference/en/cheat-sheet.html">cheat sheet</a> open while you work. Unofficial course, not made by Anthropic or Matt Pocock.</footer>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costruisci | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<ol class="steps" aria-label="Lezioni">
+<li><a href="0001-get-ready.html" title="Preparati">1</a></li>
+<li><a href="0002-the-interview.html" title="L&#x27;intervista">2</a></li>
+<li><a href="0003-build-it.html" title="Costruisci" aria-current="page">3</a></li>
+<li><a href="0004-try-it-and-fix-it.html" title="Provalo e correggilo">4</a></li>
+<li><a href="0005-stay-in-control.html" title="Tieni il controllo">5</a></li>
+</ol>
+<a href="../../reference/it/cheat-sheet.html">Scheda rapida</a>
+<a href="../en/0003-build-it.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>Costruisci</h1>
+<p class="goal">Alla fine di questa lezione la prima versione della tua idea esiste.</p>
+
+<div class="quiz">
+<p>Dalla lezione precedente: cosa chiedi prima di confermare che l'intervista è finita?</p>
+<button type="button">Un preventivo dei costi del progetto</button>
+<button type="button" data-right>Le decisioni riassunte in dieci righe</button>
+<button type="button">Un elenco di tutti i file</button>
+<p class="why" hidden>Se in quelle dieci righe c'è un errore, ci sarebbe anche in quello che Claude costruisce.</p>
+</div>
+<h2>Idea piccola o idea grande?</h2>
+<p>Nella stessa sessione dell'intervista, chiedi:</p>
+<pre><code>È abbastanza piccola da costruirla in una volta sola, o conviene dividerla in pezzi?</code></pre>
+<p>Poi segui una delle due strade qui sotto.</p>
+<h2>Idea piccola: costruiscila subito</h2>
+<p>Resta nella <strong>stessa sessione</strong> e scrivi:</p>
+<pre><code>/implement costruisci quello che abbiamo appena deciso</code></pre>
+<p>Claude scrive il codice, lo prova, rivede il proprio lavoro e crea un punto di salvataggio. Può volerci un po', e non devi stare a guardare. Quando ha finito, passa alla prossima lezione.</p>
+<h2>Idea grande: un piano, poi un pezzo alla volta</h2>
+<p>Due parole nuove. Una <strong>spec</strong> è la descrizione scritta di quello che stai costruendo. Un <strong>ticket</strong> è un piccolo pezzo del lavoro.</p>
+<p>Prima, sempre nella stessa sessione:</p>
+<ol class="do">
+<li><strong>Scrivi <code>/to-spec</code>.</strong> Claude scrive la spec partendo dalla vostra conversazione. Può farti una domanda tecnica sulle prove: chiedi una spiegazione semplice, poi accetta il consiglio.</li>
+<li><strong>Leggi la spec</strong> e confrontala con le tue risposte. <a href="https://www.aihero.dev/skills-grill-with-docs">Qui qualche dettaglio può perdersi</a>.</li>
+<li><strong>Scrivi <code>/to-tickets</code>.</strong> Claude propone un elenco di pezzi e chiede se va bene. Controlla una cosa: ogni pezzo ti dà qualcosa che puoi aprire e provare? Se no, chiedi a Claude di dividerlo in un altro modo.</li>
+</ol>
+<p>Poi, per ogni ticket:</p>
+<ol class="do" start="4">
+<li>Clicca su <strong>+ New</strong> per iniziare una <strong>nuova sessione</strong> nella stessa cartella e scrivi <code>/implement ticket 1</code></li>
+<li>Prova il risultato. Se va bene, scrivi <code>Il ticket 1 funziona. Segnalo come fatto.</code></li>
+<li>Inizia un'altra sessione nuova per il ticket 2, e così via.</li>
+</ol>
+<h2>Stessa sessione o sessione nuova?</h2>
+<p>È la regola più facile da sbagliare:</p>
+<ul>
+<li><strong>Dall'intervista ai ticket, resta nella stessa sessione.</strong> Molte delle tue risposte esistono solo in quella conversazione.</li>
+<li><strong>Per ogni ticket, inizia una nuova sessione.</strong> Claude è <a href="https://www.aihero.dev/ai-coding-dictionary/smart-zone">più lucido quando la conversazione è breve</a>. La spec e i ticket sono file nella tua cartella, quindi non si perde niente.</li>
+</ul>
+<p>Esiste anche <code>/implement-spec</code>, che costruisce tutti i ticket in una volta. È comodo, ma vedi il risultato solo alla fine. Per il primo progetto, fai un ticket alla volta.</p>
+<h2>Mettiti alla prova</h2>
+<div class="quiz">
+<p>L'intervista è finita e l'idea è grande. Dove scrivi /to-spec?</p>
+<button type="button" data-right>Nella stessa sessione di prima, subito</button>
+<button type="button">In una sessione nuova, da zero</button>
+<button type="button">In una cartella nuova, da zero</button>
+<p class="why" hidden>Le tue risposte sono in quella conversazione. Una sessione nuova non le conoscerebbe.</p>
+</div>
+<div class="quiz">
+<p>Il ticket 1 funziona. Cosa fai per il ticket 2?</p>
+<button type="button">Vado avanti nella stessa sessione</button>
+<button type="button">Nuova cartella, nella stessa sessione</button>
+<button type="button" data-right>Nuova sessione, nella stessa cartella</button>
+<p class="why" hidden>Il ticket è un file nella cartella, quindi una sessione nuova ha tutto quello che le serve.</p>
+</div>
+<div class="end">
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://www.aihero.dev/skills-ask-matt">la mappa di tutto il percorso di Matt Pocock</a>, dall'idea al progetto finito (in inglese).</p>
+<p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
+</div>
+
+<a class="next" href="0004-try-it-and-fix-it.html">Prossima lezione: Provalo e correggilo</a>
+</main>
+<footer>Tieni aperta la <a href="../../reference/it/cheat-sheet.html">scheda rapida</a> mentre lavori. Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>

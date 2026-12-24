@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get ready | Build your own ideas with Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">All lessons</a>
+<ol class="steps" aria-label="Lessons">
+<li><a href="0001-get-ready.html" title="Get ready" aria-current="page">1</a></li>
+<li><a href="0002-the-interview.html" title="The interview">2</a></li>
+<li><a href="0003-build-it.html" title="Build it">3</a></li>
+<li><a href="0004-try-it-and-fix-it.html" title="Try it and fix it">4</a></li>
+<li><a href="0005-stay-in-control.html" title="Stay in control">5</a></li>
+</ol>
+<a href="../../reference/en/cheat-sheet.html">Cheat sheet</a>
+<a href="../it/0001-get-ready.html" hreflang="it" lang="it">Italiano</a>
+</nav>
+<main>
+<h1>Get ready</h1>
+<p class="goal">At the end of this lesson, Claude Code is on your computer and knows how to interview you.</p>
+
+<p>You have an idea: "I wish there was a little app that…". This course shows you how to turn it into something that works. You won't read or write code. You will answer questions, make choices and try the result.</p>
+<h2>What you are going to use</h2>
+<p><strong>Claude Code</strong> is an AI that builds things on your computer. You write to it in normal language. It creates the files, runs the programs and fixes the errors.</p>
+<p>It has one weakness. If you only say "make me an app to split expenses", it has to guess everything you didn't say. You get something that looks fine but isn't what you wanted. This is <a href="https://github.com/mattpocock/skills#1-the-agent-didnt-do-what-i-want">the most common way these projects go wrong</a>.</p>
+<p><strong>Skills</strong> fix this. A skill is a ready-made way of working, and you start it by typing <code>/</code> and its name. The skills in this course were written by Matt Pocock, a developer and teacher, for professionals. They make Claude work in this order:</p>
+<ol class="path">
+<li><b>Interview</b> Claude asks, you decide</li>
+<li><b>Plan</b> Only for big ideas</li>
+<li><b>Build</b> One piece at a time</li>
+<li><b>Try</b> You say what to change</li>
+</ol>
+<p>In every lesson, <code>yellow means you type it</code>. Everything else is just for reading.</p>
+<h2>Do this once: install</h2>
+<p>You need a Mac, Windows or Linux computer and a <strong>paid Claude plan</strong>. The free plan doesn't include Claude Code (<a href="https://claude.com/pricing">compare the plans</a>).</p>
+<ol class="do">
+<li><strong>Get the app.</strong> Download it from <a href="https://claude.com/download">claude.com/download</a>, open it and sign in. Then click <strong>Code</strong> at the top of the sidebar.</li>
+<li><strong>Create an empty folder</strong> for your project, for example "trip-expenses". Claude can read and change what is in the folder you open, so keep private documents out of it.</li>
+<li><strong>Open the folder in Claude.</strong> Under the text box, choose <strong>Local</strong> (it means "on this computer"), then <strong>Open folder…</strong>, and pick your folder. Buttons move a little between versions, so look for the names.</li>
+<li><strong>Install the skills.</strong> Click <strong>+</strong> next to the text box, then <strong>Add plugins</strong> (or <strong>Plugins</strong>, then <strong>Browse plugins</strong>). Find "mattpocock-skills" and install it for your user account. It then works in all your projects.</li>
+<li><strong>Check.</strong> Type <code>/grill</code> in the text box. You should see "grill-with-docs" in the list. If you don't, click <strong>+ New</strong> to start a new session.</li>
+</ol>
+<p>To use a skill, type <code>/</code> and the first letters, pick it from the list, add your message after it, and press Enter. In the list the name can be longer, like "mattpocock-skills:grill-with-docs". It's the same skill.</p>
+<details>
+<summary>Do you prefer the terminal?</summary>
+<p>Install Claude Code on Mac or Linux:</p>
+<pre><code>curl -fsSL https://claude.ai/install.sh | bash</code></pre>
+<p>Or on Windows, in PowerShell:</p>
+<pre><code>irm https://claude.ai/install.ps1 | iex</code></pre>
+<p>Go to your project folder, type <code>claude</code> and sign in. Then install the skills:</p>
+<pre><code>/plugin install mattpocock-skills@claude-plugins-official</code></pre>
+</details>
+<h2>Do this for every new project</h2>
+<p>Send this message first:</p>
+<pre><code>I don&#39;t know how to code. Always talk to me in simple words and explain any technical term. Write this in a CLAUDE.md file so you remember it. Then set up Git in this folder, so we have save points. If something is missing on my computer, guide me one step at a time.</code></pre>
+<p>CLAUDE.md is a note that Claude reads at the start of every session. Git is the tool that makes save points: moments you can go back to if something breaks.</p>
+<p>Then type:</p>
+<pre><code>/setup-matt-pocock-skills</code></pre>
+<p>Claude asks a few questions. When it asks where to keep the tickets (the "issue tracker"), answer <code>local markdown</code>. They become simple files in your folder, and you don't need another account. For everything else, say yes to the recommendation.</p>
+<h2>Check yourself</h2>
+<div class="quiz">
+<p>You only write "make me an app to split expenses". What usually happens?</p>
+<button type="button" data-right>Claude guesses what you didn't say</button>
+<button type="button">Claude refuses until you write code</button>
+<button type="button">Claude asks someone else for help</button>
+<p class="why" hidden>It fills the gaps by guessing. That's why every idea here starts with an interview.</p>
+</div>
+<div class="quiz">
+<p>Which folder do you open in Claude for a new project?</p>
+<button type="button">My Documents, so everything is there</button>
+<button type="button" data-right>A new one, with nothing private</button>
+<button type="button">The desktop, so I find it</button>
+<p class="why" hidden>Claude can read and change what is inside. One project, one folder, nothing private.</p>
+</div>
+<div class="end">
+<p><strong>Best source for this lesson:</strong> <a href="https://code.claude.com/docs/en/desktop-quickstart">the official guide to the desktop app</a>.</p>
+<p><b>Something unclear?</b> Copy the sentence into Claude and write <code>Explain this with an example about my project.</code> Claude is also your teacher.</p>
+</div>
+
+<a class="next" href="0002-the-interview.html">Next lesson: The interview</a>
+</main>
+<footer>Keep the <a href="../../reference/en/cheat-sheet.html">cheat sheet</a> open while you work. Unofficial course, not made by Anthropic or Matt Pocock.</footer>
+</body>
+</html>

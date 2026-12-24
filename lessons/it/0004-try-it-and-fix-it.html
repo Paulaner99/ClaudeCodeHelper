@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Provalo e correggilo | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<ol class="steps" aria-label="Lezioni">
+<li><a href="0001-get-ready.html" title="Preparati">1</a></li>
+<li><a href="0002-the-interview.html" title="L&#x27;intervista">2</a></li>
+<li><a href="0003-build-it.html" title="Costruisci">3</a></li>
+<li><a href="0004-try-it-and-fix-it.html" title="Provalo e correggilo" aria-current="page">4</a></li>
+<li><a href="0005-stay-in-control.html" title="Tieni il controllo">5</a></li>
+</ol>
+<a href="../../reference/it/cheat-sheet.html">Scheda rapida</a>
+<a href="../en/0004-try-it-and-fix-it.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>Provalo e correggilo</h1>
+<p class="goal">Alla fine di questa lezione sai dire cosa non va in un modo che Claude può risolvere.</p>
+
+<div class="quiz">
+<p>Dalla lezione precedente: quando usi /to-spec e /to-tickets?</p>
+<button type="button">Sempre, anche per le idee piccole</button>
+<button type="button" data-right>Solo se l'idea è davvero grande</button>
+<button type="button">Solo se qualcosa si è rotto</button>
+<p class="why" hidden>Un'idea piccola passa direttamente dall'intervista a /implement, nella stessa sessione.</p>
+</div>
+<h2>Aprilo</h2>
+<pre><code>Come lo apro? Aprilo tu.</code></pre>
+<p>Se il progetto è una pagina web, Claude può mostrartela direttamente dentro l'app.</p>
+<p>Ora usalo come farebbe un amico molto pignolo:</p>
+<ol class="do">
+<li>Lascia un campo vuoto.</li>
+<li>Scrivi un numero enorme, poi un nome lunghissimo.</li>
+<li>Chiudilo e riaprilo. I tuoi dati ci sono ancora?</li>
+<li>Usalo sul serio, con un esempio vero della tua vita.</li>
+</ol>
+<h2>Di' tre cose</h2>
+<p>Quando qualcosa non va, di' <strong>cosa hai fatto, cosa è successo e cosa ti aspettavi</strong>:</p>
+<pre><code>Ho aggiunto una cena da 60 euro, pagata da Anna, divisa tra tre persone. Dice che Marco e Sara devono 30 a testa. Mi aspettavo 20 a testa.</code></pre>
+<p>È molto più utile di "non funziona". Aiuta anche uno screenshot: trascinalo nella casella di testo.</p>
+<h2>Cosa fare dopo</h2>
+<table>
+<thead>
+<tr>
+<th>Cosa hai trovato</th>
+<th>Cosa fare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Una piccola modifica: un colore, un testo, un pulsante</td>
+<td>Chiedila con parole normali</td>
+</tr>
+<tr>
+<td>Qualcosa è rotto, e chiederlo una volta non è bastato</td>
+<td><code>/diagnosing-bugs</code> e le tre cose qui sopra</td>
+</tr>
+<tr>
+<td>Una funzione nuova</td>
+<td>Torna all'intervista: <code>/grill-with-docs</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>/diagnosing-bugs</code> è lenta apposta. <a href="https://www.aihero.dev/skills-diagnosing-bugs">Non lascia che Claude tiri a indovinare</a>: prima deve far succedere di nuovo il problema, poi cerca la causa.</p>
+<h2>Salva, o torna indietro</h2>
+<p>Quando il risultato ti piace:</p>
+<pre><code>Crea un punto di salvataggio.</code></pre>
+<p>Quando una modifica ha peggiorato le cose:</p>
+<pre><code>Torna all&#39;ultimo punto di salvataggio. Prima dimmi cosa perdo.</code></pre>
+<h2>Mettiti alla prova</h2>
+<div class="quiz">
+<p>Quale messaggio aiuta di più Claude?</p>
+<button type="button">Non funziona per niente, puoi sistemarlo per favore</button>
+<button type="button">Il totale mi sembra sbagliato, puoi ricontrollare tutto</button>
+<button type="button" data-right>60 diviso tre: dice 30, mi aspettavo 20</button>
+<p class="why" hidden>Dice cosa hai fatto, cosa è successo e cosa ti aspettavi.</p>
+</div>
+<div class="quiz">
+<p>Funziona tutto, e ti viene in mente una funzione nuova. Cosa scrivi?</p>
+<button type="button" data-right>/grill-with-docs e la nuova funzione</button>
+<button type="button">/diagnosing-bugs e la nuova funzione</button>
+<button type="button">/wait-what e la nuova funzione</button>
+<p class="why" hidden>Ogni funzione nuova parte da un'intervista, proprio come la prima idea. Questa volta è più breve.</p>
+</div>
+<div class="end">
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://www.aihero.dev/skills-diagnosing-bugs">la guida di Matt Pocock a diagnosing-bugs</a> (in inglese).</p>
+<p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
+</div>
+
+<a class="next" href="0005-stay-in-control.html">Prossima lezione: Tieni il controllo</a>
+</main>
+<footer>Tieni aperta la <a href="../../reference/it/cheat-sheet.html">scheda rapida</a> mentre lavori. Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tieni il controllo | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<ol class="steps" aria-label="Lezioni">
+<li><a href="0001-get-ready.html" title="Preparati">1</a></li>
+<li><a href="0002-the-interview.html" title="L&#x27;intervista">2</a></li>
+<li><a href="0003-build-it.html" title="Costruisci">3</a></li>
+<li><a href="0004-try-it-and-fix-it.html" title="Provalo e correggilo">4</a></li>
+<li><a href="0005-stay-in-control.html" title="Tieni il controllo" aria-current="page">5</a></li>
+</ol>
+<a href="../../reference/it/cheat-sheet.html">Scheda rapida</a>
+<a href="../en/0005-stay-in-control.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>Tieni il controllo</h1>
+<p class="goal">Alla fine di questa lezione sai cosa permettere, cosa evitare e cosa fare quando ti blocchi.</p>
+
+<div class="quiz">
+<p>Dalla lezione precedente: Claude dice "fatto". Come sai che è vero?</p>
+<button type="button">Leggo il codice che ha scritto</button>
+<button type="button">Chiedo a Claude se è sicuro</button>
+<button type="button" data-right>Lo apro e lo provo io</button>
+<p class="why" hidden>Claude può dire "fatto" e sbagliarsi. Fidati di quello che hai provato.</p>
+</div>
+<h2>Quanto può fare Claude senza chiedere</h2>
+<p>Sotto la casella di testo puoi scegliere una <a href="https://code.claude.com/docs/it/permission-modes">modalità di permesso</a>:</p>
+<table>
+<thead>
+<tr>
+<th>Modalità</th>
+<th>Cosa fa Claude</th>
+<th>Quando usarla</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Manual</strong></td>
+<td>Chiede prima di modificare un file o eseguire un comando</td>
+<td>Il primo giorno</td>
+</tr>
+<tr>
+<td><strong>Accept edits</strong></td>
+<td>Modifica i file liberamente, chiede ancora prima della maggior parte dei comandi</td>
+<td>Tutti i giorni</td>
+</tr>
+<tr>
+<td><strong>Auto</strong></td>
+<td>Lavora senza fermarsi, mentre un controllo automatico blocca le azioni rischiose</td>
+<td>Costruzioni lunghe</td>
+</tr>
+</tbody>
+</table>
+<p>Lascia stare <strong>Bypass permissions</strong>: toglie quasi tutta la protezione.</p>
+<p>Quando Claude chiede un permesso e non capisci, rispondi di no e chiedi:</p>
+<pre><code>Cosa fa, e cosa potrebbe andare storto?</code></pre>
+<h2>Quattro regole di sicurezza</h2>
+<ol>
+<li><strong>Non scrivere mai password, numeri di carta o chiavi segrete nella chat.</strong> Se il progetto ne ha bisogno, chiedi a Claude come conservarle in modo sicuro.</li>
+<li><strong>Attenzione ai dati e ai soldi degli altri.</strong> Uno strumento per te va benissimo. Prima di mettere online qualcosa che raccoglie dati personali o pagamenti, fallo controllare a una persona esperta.</li>
+<li><strong>Tieni una copia da un'altra parte.</strong> I punti di salvataggio stanno nella stessa cartella, quindi se il computer si rompe perdi anche quelli.</li>
+<li><strong>Chiedi prima di condividere.</strong> Scrivi <code>Qual è il modo più semplice per mandarlo a un amico, e quali sono i rischi?</code> Se il progetto è un solo file, spesso basta mandare quel file.</li>
+</ol>
+<p>Il tuo piano ha anche un <strong>limite di utilizzo</strong>. Per vedere quanto ti resta, clicca sul piccolo anello sotto la casella di testo o accanto al tuo nome. Se raggiungi il limite, i tuoi file sono al sicuro: aspetta che si azzeri e continua.</p>
+<h2>Quando ti blocchi</h2>
+<p><strong>Scrivo <code>/</code> ma la skill non compare.</strong> Clicca su <strong>+ New</strong> per iniziare una nuova sessione. Se manca ancora, controlla che "mattpocock-skills" sia installato (lezione 1).</p>
+<p><strong>Le domande sono troppe.</strong> Scrivi <code>Per il resto usa i tuoi consigli, ed elencameli così li controllo.</code></p>
+<p><strong>Claude ha iniziato a costruire prima della fine.</strong> Clicca sul pulsante di stop e scrivi <code>Fermati. Siamo ancora nell'intervista.</code></p>
+<p><strong>Mi chiede di scegliere tra CLAUDE.md e AGENTS.md.</strong> Scegli CLAUDE.md.</p>
+<p><strong>Ho chiuso l'app.</strong> I file sono nella cartella e le sessioni sono nella barra laterale. Apri l'ultima e scrivi <code>Dove eravamo rimasti?</code></p>
+<p><strong>Il progetto è diventato un pasticcio.</strong> Torna all'ultimo punto di salvataggio che funzionava, inizia una nuova sessione e fai una breve intervista solo sul prossimo pezzo.</p>
+<h2>Altre skill, per quando ti servono</h2>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Quando usarla</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/ask-matt</code></td>
+<td>Non sai quale skill usare. Descrivi la tua situazione.</td>
+</tr>
+<tr>
+<td><code>/grill-me</code></td>
+<td>La stessa intervista, per piani che non sono software: un viaggio, un discorso, un evento.</td>
+</tr>
+<tr>
+<td><code>/research</code></td>
+<td>Ti servono informazioni affidabili, con i link alle fonti.</td>
+</tr>
+<tr>
+<td><code>/to-questionnaire</code></td>
+<td>Le risposte le ha qualcun altro. Claude prepara le domande da mandare.</td>
+</tr>
+<tr>
+<td><code>/teach</code></td>
+<td>Vuoi imparare qualcosa, un passo alla volta, in più sessioni.</td>
+</tr>
+<tr>
+<td><code>/wayfinder</code></td>
+<td>L'idea è enorme e non sai da dove iniziare. È lenta, quindi tienila per questo caso.</td>
+</tr>
+</tbody>
+</table>
+<p>Nell'elenco ne vedrai altre. La maggior parte è per sviluppatori professionisti, e puoi ignorarle.</p>
+<h2>Mettiti alla prova</h2>
+<div class="quiz">
+<p>Claude chiede un permesso e non capisci a cosa serve. Cosa fai?</p>
+<button type="button" data-right>Rifiuto, poi chiedo a cosa serve</button>
+<button type="button">Accetto, Claude sa cosa è meglio</button>
+<button type="button">Passo a una modalità senza domande</button>
+<p class="why" hidden>Dire di no non rompe niente. Claude te lo spiega, e puoi dire di sì dopo.</p>
+</div>
+<div class="quiz">
+<p>Vuoi mettere online una pagina che raccoglie gli indirizzi dei tuoi amici. Cosa viene prima?</p>
+<button type="button">Claude mi dice che è tutta sicura</button>
+<button type="button" data-right>Una persona esperta controlla che sia sicura</button>
+<button type="button">I miei amici la provano e approvano</button>
+<p class="why" hidden>Quegli indirizzi sono di altre persone. Per uno strumento che usi solo tu, questo passo non serve.</p>
+</div>
+<h2>Ora tocca a te</h2>
+<p>Costruisci la tua prima idea piccola, poi <strong>mostrala a un amico o a un'amica</strong> e guarda come la usa, senza aiutare. In quei cinque minuti imparerai più che da qualsiasi corso.</p>
+<div class="end">
+<p><strong>La fonte migliore per questa lezione:</strong> <a href="https://code.claude.com/docs/it/permission-modes">la pagina ufficiale sulle modalità di permesso</a>. Per conoscere altre persone che costruiscono con Claude, c'è <a href="https://claude.com/community">la pagina della community di Anthropic</a> (in inglese).</p>
+<p><b>Qualcosa non è chiaro?</b> Copia la frase in Claude e scrivi <code>Spiegamelo con un esempio sul mio progetto.</code> Claude è anche il tuo insegnante.</p>
+</div>
+
+<a class="next" href="../../reference/it/cheat-sheet.html">Apri la scheda rapida</a>
+</main>
+<footer>Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>

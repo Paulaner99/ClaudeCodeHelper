@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scheda rapida | Realizza le tue idee con Claude Code</title>
+<link rel="stylesheet" href="../../assets/course.css">
+<script src="../../assets/course.js" defer></script>
+</head>
+<body>
+<nav class="bar">
+<a class="home" href="../../index.html">Tutte le lezioni</a>
+<a href="cheat-sheet.pdf">Scarica il PDF da stampare</a>
+<a href="../en/cheat-sheet.html" hreflang="en" lang="en">English</a>
+</nav>
+<main>
+<h1>Scheda rapida</h1>
+<p class="goal">Da un'idea a qualcosa che funziona, senza scrivere codice. Il giallo è quello che scrivi tu.</p>
+
+<h2>Il percorso</h2>
+<table>
+<thead>
+<tr>
+<th>Passo</th>
+<th>Cosa scrivi</th>
+<th>Sessione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Intervista</strong></td>
+<td><code>/grill-with-docs</code> e la tua idea in due frasi</td>
+<td>Inizia qui</td>
+</tr>
+<tr>
+<td><strong>2. Controlla</strong></td>
+<td><code>Riassumi in dieci righe cosa abbiamo deciso, compreso quello che abbiamo lasciato fuori.</code></td>
+<td>La stessa</td>
+</tr>
+<tr>
+<td><strong>3. Costruisci un'idea piccola</strong></td>
+<td><code>/implement costruisci quello che abbiamo appena deciso</code></td>
+<td>La stessa</td>
+</tr>
+<tr>
+<td><strong>3. Costruisci un'idea grande</strong></td>
+<td><code>/to-spec</code>, leggila, poi <code>/to-tickets</code></td>
+<td>La stessa</td>
+</tr>
+<tr>
+<td></td>
+<td><code>/implement ticket 1</code>, provalo, poi il ticket 2, e così via</td>
+<td><strong>Una nuova per ogni ticket</strong></td>
+</tr>
+<tr>
+<td><strong>4. Prova</strong></td>
+<td><code>Aprilo tu.</code> Poi di' cosa cambiare.</td>
+<td>Una qualsiasi</td>
+</tr>
+</tbody>
+</table>
+<h2>Quale skill mi serve?</h2>
+<table>
+<thead>
+<tr>
+<th>Situazione</th>
+<th>Skill</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ho un'idea, o una funzione nuova</td>
+<td><code>/grill-with-docs</code></td>
+</tr>
+<tr>
+<td>Non ho capito l'ultimo messaggio</td>
+<td><code>/wait-what in italiano</code></td>
+</tr>
+<tr>
+<td>Non riesco a decidere senza vederlo</td>
+<td><code>/prototype</code></td>
+</tr>
+<tr>
+<td>È rotto, e chiederlo una volta non è bastato</td>
+<td><code>/diagnosing-bugs</code></td>
+</tr>
+<tr>
+<td>Non so quale skill usare</td>
+<td><code>/ask-matt</code></td>
+</tr>
+<tr>
+<td>Il mio piano non è software (un viaggio, un discorso, un evento)</td>
+<td><code>/grill-me</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Nuovo progetto</h2>
+<p>Crea una cartella vuota, aprila nella scheda <strong>Code</strong>, manda questo messaggio, poi scrivi <code>/setup-matt-pocock-skills</code> e rispondi <code>local markdown</code>.</p>
+<pre><code>Non so programmare. Parlami sempre in italiano, con parole semplici, e spiegami ogni termine tecnico. Scrivilo in un file CLAUDE.md così te lo ricordi. Poi configura Git in questa cartella, così abbiamo dei punti di salvataggio. Se manca qualcosa sul mio computer, guidami un passo alla volta.</code></pre>
+<h2>Messaggi da copiare</h2>
+<div class="pair">
+<section class="one">
+<h3>Qualcosa non va</h3>
+<pre><code>Ho fatto … . È successo: … . Mi aspettavo: … .</code></pre>
+</section>
+<section class="one">
+<h3>Torna indietro</h3>
+<pre><code>Torna all&#39;ultimo punto di salvataggio. Prima dimmi cosa perdo.</code></pre>
+</section>
+<section class="one">
+<h3>Troppe domande</h3>
+<pre><code>Per il resto usa i tuoi consigli, ed elencameli così li controllo.</code></pre>
+</section>
+<section class="one">
+<h3>Non capisco un permesso</h3>
+<pre><code>Cosa fa, e cosa potrebbe andare storto?</code></pre>
+</section>
+</div>
+<div class="pair">
+<section class="one">
+<h2>Rispondere all'intervista</h2>
+<ul>
+<li>"Sì" accetta il consiglio.</li>
+<li><code>Cosa cambia per me?</code> è una buona risposta.</li>
+<li>Di' anche cosa <strong>non</strong> vuoi.</li>
+<li>Per le grosse aggiunte: <code>Non nella prima versione.</code></li>
+<li>Primo progetto: <code>Deve aprirsi con un doppio clic, senza account e senza servizi online.</code></li>
+</ul>
+</section>
+<section class="one">
+<h2>Senza chiederti</h2>
+<ul>
+<li><strong>Manual</strong>: chiede ogni volta. Per il primo giorno.</li>
+<li><strong>Accept edits</strong>: modifica i file, chiede prima della maggior parte dei comandi. Per tutti i giorni.</li>
+<li><strong>Auto</strong>: non si ferma, un controllo automatico blocca le azioni rischiose. Per le costruzioni lunghe.</li>
+<li><strong>Bypass permissions</strong>: lascialo stare.</li>
+</ul>
+</section>
+</div>
+<div class="pair">
+<section class="one">
+<h2>Sempre</h2>
+<ol>
+<li>Un progetto, una cartella, niente di privato.</li>
+<li>Niente password, numeri di carta o chiavi segrete nella chat.</li>
+<li>Se non capisci un permesso, rispondi di no e chiedi.</li>
+<li>Fidati di quello che hai provato, non della parola "fatto".</li>
+<li>Tieni una copia della cartella da un'altra parte.</li>
+<li>Dati personali o pagamenti online? Prima controlla una persona esperta.</li>
+</ol>
+</section>
+<section class="one">
+<h2>Parole</h2>
+<ul>
+<li><strong>Skill</strong>: un metodo di lavoro già pronto, si avvia con <code>/</code></li>
+<li><strong>Sessione</strong>: una conversazione. Una nuova dimentica quella vecchia, ma i file restano.</li>
+<li><strong>Spec</strong>: la descrizione scritta di quello che costruisci.</li>
+<li><strong>Ticket</strong>: un piccolo pezzo del lavoro.</li>
+<li><strong>Commit</strong>: un punto di salvataggio a cui puoi tornare.</li>
+</ul>
+</section>
+</div>
+</main>
+<footer>Corso non ufficiale: non è fatto da Anthropic né da Matt Pocock.</footer>
+</body>
+</html>
