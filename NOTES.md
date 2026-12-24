@@ -3,6 +3,7 @@
 ## Decisions
 - Cloud sessions with GitHub are the main path. Working on your own computer is only a fold-out in lesson 1.
 - Tickets live in GitHub Issues, so people use the number Claude gives them: the spec has a number too.
+- New projects start from the **New repository** button in the session's repository menu. The official docs didn't mention it in December 2026, so its absence there isn't a reason to remove it. github.com/new stays as the backup.
 - One habit is repeated everywhere: "put it on main" before leaving a session.
 
 ## Style
