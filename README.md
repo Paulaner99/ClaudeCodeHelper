@@ -16,7 +16,7 @@ Senza internet? Scarica questa cartella (**Code**, poi **Download ZIP**) e apri 
 
 ## Always up to date · Sempre aggiornato
 
-**Last checked · Ultimo controllo:** 2026-12-24, mattpocock-skills 1.3.1
+**Last checked · Ultimo controllo:** 2027-01-01, mattpocock-skills 1.3.1
 
 Checked and updated every month. Unofficial: not made by Anthropic or Matt Pocock.
 Controllato e aggiornato ogni mese. Non ufficiale: non è fatto da Anthropic né da Matt Pocock.
